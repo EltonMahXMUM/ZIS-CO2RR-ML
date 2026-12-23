@@ -46,8 +46,8 @@ from modeling import (
 
 RES_ADV = REL / "results" / "advanced"
 RES_ADV.mkdir(parents=True, exist_ok=True)
-ORG_MAIN = REL / "origin_csv" / "Main_Figures"
-ORG_TBL = REL / "origin_csv" / "Tables"
+ORG_MAIN = REL / "figure_csv" / "Main_Figures"
+ORG_TBL = REL / "figure_csv" / "Tables"
 PREV_DIR = REL / "figures_preview"
 ORG_MAIN.mkdir(parents=True, exist_ok=True)
 ORG_TBL.mkdir(parents=True, exist_ok=True)

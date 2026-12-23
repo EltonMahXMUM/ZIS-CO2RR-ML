@@ -52,7 +52,7 @@ from modeling import (
 RELEASE_ROOT = Path(__file__).resolve().parents[1]
 CURATED_DIR = RELEASE_ROOT / "data" / "curated"
 OUT_DIR = RELEASE_ROOT / "results" / "physics_enhanced"
-ORIGIN_MAIN = RELEASE_ROOT / "origin_csv" / "Main_Figures"
+ORIGIN_MAIN = RELEASE_ROOT / "figure_csv" / "Main_Figures"
 
 SEEDS_5 = [17001, 17002, 17003, 17004, 17005]
 

@@ -1,4 +1,4 @@
-"""Export OriginPro-ready CSV tables and verification preview plots for manuscript figures."""
+"""Export plotting software-ready CSV tables and verification preview plots for manuscript figures."""
 from __future__ import annotations
 
 import json
@@ -22,7 +22,7 @@ plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["DejaVu Sa
 from data_curation import CURATED_DIR, RELEASE_ROOT
 
 RESULTS_DIR = RELEASE_ROOT / "results"
-ORIGIN_DIR = RELEASE_ROOT / "origin_csv"
+ORIGIN_DIR = RELEASE_ROOT / "figure_csv"
 PREV_DIR = RELEASE_ROOT / "figures_preview"
 
 DISPLAY_NAMES = {
@@ -345,7 +345,7 @@ def export_all_origin_and_previews() -> None:
     plt.close(fig)
 
     pd.DataFrame(index_rows).to_csv(ORIGIN_DIR / "00_START_HERE_Figure_file_index.csv", index=False)
-    print(f"Exported {len(index_rows)} indexed Origin CSV groups and 4 verification preview figures cleanly.", flush=True)
+    print(f"Exported {len(index_rows)} indexed figure CSV groups and 4 verification preview figures cleanly.", flush=True)
 
 
 def render_fig05_preview(

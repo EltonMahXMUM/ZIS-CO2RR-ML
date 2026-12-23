@@ -12,7 +12,7 @@ from advanced_diagnostics import main as run_advanced_diagnostics
 from catalytic_interactions import run_catalytic_mechanisms
 from diagnostics import run_diagnostics
 from explain_shap import run_all_shap
-from export_origin import export_all_origin_and_previews
+from export_figure_csv import export_all_origin_and_previews
 from modeling import run_all_modeling
 from physics_enhanced_lpo import run_all_physics_enhanced
 
@@ -24,7 +24,7 @@ def main() -> None:
     run_all_modeling()
     print("[3/7] Computing held-out SHAP attributions and category summaries...", flush=True)
     run_all_shap()
-    print("[4/7] Exporting OriginPro CSV tables and verification previews...", flush=True)
+    print("[4/7] Exporting figure-ready CSV tables and verification previews...", flush=True)
     export_all_origin_and_previews()
     print("[5/7] Running modified-only ranking, L1 LPO, design windows, and AD checks...", flush=True)
     run_advanced_diagnostics()

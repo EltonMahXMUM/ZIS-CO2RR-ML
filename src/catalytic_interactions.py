@@ -26,7 +26,7 @@ RELEASE_ROOT = Path(__file__).resolve().parents[1]
 CURATED_DIR = RELEASE_ROOT / "data" / "curated"
 RESULTS_DIR = RELEASE_ROOT / "results"
 OUT_DIR = RESULTS_DIR / "catalytic_mechanisms"
-ORIGIN_MAIN_DIR = RELEASE_ROOT / "origin_csv" / "Main_Figures"
+ORIGIN_MAIN_DIR = RELEASE_ROOT / "figure_csv" / "Main_Figures"
 
 PROTOCOL_FEATURES = {
     "protocol_family",
