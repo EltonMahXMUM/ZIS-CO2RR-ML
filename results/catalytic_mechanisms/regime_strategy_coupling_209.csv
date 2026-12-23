@@ -1,0 +1,14 @@
+reactor_regime,strategy_family,n_records,n_papers,paper_balanced_y_cen,raw_mean_y_cen,regime_median_co_rate
+Donor-free gas-solid H2O vapor,heterojunction_or_composite,6,2,0.24716076124639388,0.24716076124639388,7.11
+Donor-free gas-solid H2O vapor,host_or_morphology_control,2,2,-0.5917764610237525,-0.5917764610237525,7.11
+Donor-free gas-solid H2O vapor,physical_mixture,1,1,-0.29941164543085996,-0.29941164543085996,7.11
+MeCN/TEOA + [Co(bpy)3]2+,heterojunction_or_composite,10,2,-0.12051252322093628,-0.24965584530929216,211.0
+MeCN/TEOA + [Co(bpy)3]2+,host_or_morphology_control,3,2,-0.33698094329534434,-0.09465283362972698,211.0
+MeCN/TEOA + [Co(bpy)3]2+,physical_mixture,4,1,0.43936707776985173,0.43936707776985173,211.0
+MeCN/TEOA + [Co(bpy)3]2+,vacancy_heterojunction,4,1,0.2557621607256717,0.2557621607256717,211.0
+Mediator-free liquid / slurry,defect_only_control,2,1,-0.8537570295116201,-0.8537570295116201,29.5
+Mediator-free liquid / slurry,dopant_or_lattice_modification,21,4,0.2741955357142983,0.29162992792474673,29.5
+Mediator-free liquid / slurry,heterojunction_or_composite,35,8,0.4641299117046681,0.32164434873066217,29.5
+Mediator-free liquid / slurry,host_or_morphology_control,12,9,-1.3195774680891867,-1.2751245086792393,29.5
+Mediator-free liquid / slurry,physical_mixture,1,1,-0.3727725288187522,-0.3727725288187522,29.5
+Mediator-free liquid / slurry,nan,108,41,-2.004348119540873e-17,-6.167905692361981e-17,29.5

@@ -1,0 +1,7 @@
+﻿stage,records,interpretation
+distinct union of inherited 274 and checked 12,282,8 checked rows are additional; 4 overlap
+source-front supported ZnIn2S4 provisional,205,Not sample-level verification
+source-checked ZnIn2S4 pilot,4,"Included in 209, not an independent test set"
+pending host verification,65,Not assumed irrelevant; excluded until reviewed
+other reviewed host Zn3In2S6,8,Excluded from ZnIn2S4-only scope
+scope-supported exploratory input,209,57 DOI groups; inherited outcomes remain provisional

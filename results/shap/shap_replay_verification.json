@@ -1,0 +1,477 @@
+{
+  "exact_replay_checks": [
+    {
+      "task": "task1b_209_centered_lpo",
+      "family": "ExtraTrees",
+      "target_unit": "within-study centered ln(1 + CO rate)",
+      "n_rows_explained": 209,
+      "n_source_features": 17,
+      "max_replay_abs_diff": 0.0,
+      "n_replay_exceeding_1e6": 0,
+      "max_additivity_abs_diff": 9.242606680004428e-15,
+      "n_additivity_exceeding_1e5": 0,
+      "top5_features": [
+        {
+          "source_feature": "is_pristine_or_host_control",
+          "mean_abs_shap": 0.08288257397843725,
+          "relative_importance_pct": 100.00000000000001,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "modifier_family",
+          "mean_abs_shap": 0.06795666786704843,
+          "relative_importance_pct": 81.99150268273287,
+          "feature_is_categorical": 1
+        },
+        {
+          "source_feature": "modifier_component_count",
+          "mean_abs_shap": 0.0581743962835439,
+          "relative_importance_pct": 70.18893537099676,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "protocol_family",
+          "mean_abs_shap": 0.05108829312620258,
+          "relative_importance_pct": 61.63936600170469,
+          "feature_is_categorical": 1
+        },
+        {
+          "source_feature": "strategy_family",
+          "mean_abs_shap": 0.03900164615984572,
+          "relative_importance_pct": 47.056509333303765,
+          "feature_is_categorical": 1
+        }
+      ]
+    },
+    {
+      "task": "task1b_209_centered_lpo",
+      "family": "RandomForest",
+      "target_unit": "within-study centered ln(1 + CO rate)",
+      "n_rows_explained": 209,
+      "n_source_features": 17,
+      "max_replay_abs_diff": 0.0,
+      "n_replay_exceeding_1e6": 0,
+      "max_additivity_abs_diff": 1.7763568394002505e-15,
+      "n_additivity_exceeding_1e5": 0,
+      "top5_features": [
+        {
+          "source_feature": "modifier_component_count",
+          "mean_abs_shap": 0.0873058074761888,
+          "relative_importance_pct": 100.00000000000001,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "bet_m2_g",
+          "mean_abs_shap": 0.044185260823157574,
+          "relative_importance_pct": 50.60976136691522,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "has_modifier",
+          "mean_abs_shap": 0.04373157633852027,
+          "relative_importance_pct": 50.09011153175272,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "bandgap_ev",
+          "mean_abs_shap": 0.03186269471713368,
+          "relative_importance_pct": 36.495504294858854,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "modifier_family",
+          "mean_abs_shap": 0.028509352948126232,
+          "relative_importance_pct": 32.65458939361128,
+          "feature_is_categorical": 1
+        }
+      ]
+    },
+    {
+      "task": "task1b_209_centered_lpo",
+      "family": "XGBoost",
+      "target_unit": "within-study centered ln(1 + CO rate)",
+      "n_rows_explained": 209,
+      "n_source_features": 17,
+      "max_replay_abs_diff": 0.0,
+      "n_replay_exceeding_1e6": 0,
+      "max_additivity_abs_diff": 9.445211617276073e-07,
+      "n_additivity_exceeding_1e5": 0,
+      "top5_features": [
+        {
+          "source_feature": "modifier_component_count",
+          "mean_abs_shap": 0.10240731177446054,
+          "relative_importance_pct": 100.0,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "is_pristine_or_host_control",
+          "mean_abs_shap": 0.07235757309640424,
+          "relative_importance_pct": 70.6566473063592,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "bandgap_ev",
+          "mean_abs_shap": 0.0467496531553601,
+          "relative_importance_pct": 45.65069851488773,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "strategy_family",
+          "mean_abs_shap": 0.03997350066216035,
+          "relative_importance_pct": 39.033834566614786,
+          "feature_is_categorical": 1
+        },
+        {
+          "source_feature": "has_modifier",
+          "mean_abs_shap": 0.03448647047748397,
+          "relative_importance_pct": 33.67578923801472,
+          "feature_is_categorical": 0
+        }
+      ]
+    },
+    {
+      "task": "task1b_209_centered_lpo",
+      "family": "SVR",
+      "target_unit": "within-study centered ln(1 + CO rate)",
+      "n_rows_explained": 209,
+      "n_source_features": 17,
+      "max_replay_abs_diff": 0.0,
+      "n_replay_exceeding_1e6": 0,
+      "max_additivity_abs_diff": 4.440892098500626e-16,
+      "n_additivity_exceeding_1e5": 0,
+      "top5_features": [
+        {
+          "source_feature": "loading_weighted_en_mismatch_clean",
+          "mean_abs_shap": 0.027343293667655897,
+          "relative_importance_pct": 100.0,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "loading_fraction_clean",
+          "mean_abs_shap": 0.024575439292621366,
+          "relative_importance_pct": 89.87739220930578,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "modifier_component_count",
+          "mean_abs_shap": 0.021471859550487946,
+          "relative_importance_pct": 78.52696829967778,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "strategy_family",
+          "mean_abs_shap": 0.015659464297228254,
+          "relative_importance_pct": 57.269853762173774,
+          "feature_is_categorical": 1
+        },
+        {
+          "source_feature": "zis_electronegativity_mismatch",
+          "mean_abs_shap": 0.013285938224294754,
+          "relative_importance_pct": 48.58938497233987,
+          "feature_is_categorical": 0
+        }
+      ]
+    },
+    {
+      "task": "task1a_209_abs_lpo",
+      "family": "RandomForest",
+      "target_unit": "ln(1 + CO rate)",
+      "n_rows_explained": 209,
+      "n_source_features": 43,
+      "max_replay_abs_diff": 0.0,
+      "n_replay_exceeding_1e6": 0,
+      "max_additivity_abs_diff": 7.993605777301127e-15,
+      "n_additivity_exceeding_1e5": 0,
+      "top5_features": [
+        {
+          "source_feature": "temperature_c",
+          "mean_abs_shap": 0.1864510351126103,
+          "relative_importance_pct": 100.0,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "nanosheet_thickness_nm",
+          "mean_abs_shap": 0.14644651010840598,
+          "relative_importance_pct": 78.544219408574,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "reaction_duration_h",
+          "mean_abs_shap": 0.126754813348016,
+          "relative_importance_pct": 67.9828960302957,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "pore_volume_cm3_g",
+          "mean_abs_shap": 0.12480804957952339,
+          "relative_importance_pct": 66.93878073894491,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "catalyst_mass_mg",
+          "mean_abs_shap": 0.12294487411748228,
+          "relative_importance_pct": 65.93949668513646,
+          "feature_is_categorical": 0
+        }
+      ]
+    },
+    {
+      "task": "task1a_209_abs_lpo",
+      "family": "ExtraTrees",
+      "target_unit": "ln(1 + CO rate)",
+      "n_rows_explained": 209,
+      "n_source_features": 43,
+      "max_replay_abs_diff": 0.0,
+      "n_replay_exceeding_1e6": 0,
+      "max_additivity_abs_diff": 3.108624468950438e-14,
+      "n_additivity_exceeding_1e5": 0,
+      "top5_features": [
+        {
+          "source_feature": "protocol_family",
+          "mean_abs_shap": 0.22891619727203144,
+          "relative_importance_pct": 100.0,
+          "feature_is_categorical": 1
+        },
+        {
+          "source_feature": "temperature_c",
+          "mean_abs_shap": 0.18705694406070342,
+          "relative_importance_pct": 81.71415840811615,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "morphology_family",
+          "mean_abs_shap": 0.13033363561767408,
+          "relative_importance_pct": 56.93508680069185,
+          "feature_is_categorical": 1
+        },
+        {
+          "source_feature": "has_sulfur_vacancy_design",
+          "mean_abs_shap": 0.13007487292922848,
+          "relative_importance_pct": 56.82204862710289,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "sacrificial_agent_family",
+          "mean_abs_shap": 0.11444369106152444,
+          "relative_importance_pct": 49.993706179526406,
+          "feature_is_categorical": 1
+        }
+      ]
+    },
+    {
+      "task": "task1a_209_abs_lpo",
+      "family": "XGBoost",
+      "target_unit": "ln(1 + CO rate)",
+      "n_rows_explained": 209,
+      "n_source_features": 43,
+      "max_replay_abs_diff": 0.0,
+      "n_replay_exceeding_1e6": 0,
+      "max_additivity_abs_diff": 3.3695832826197147e-06,
+      "n_additivity_exceeding_1e5": 0,
+      "top5_features": [
+        {
+          "source_feature": "liquid_volume_ml",
+          "mean_abs_shap": 0.2468072501519187,
+          "relative_importance_pct": 100.0,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "temperature_c",
+          "mean_abs_shap": 0.23735533049302265,
+          "relative_importance_pct": 96.17032333811991,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "reaction_duration_h",
+          "mean_abs_shap": 0.2345322522570927,
+          "relative_importance_pct": 95.0264840731906,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "catalyst_mass_mg",
+          "mean_abs_shap": 0.20707060993815055,
+          "relative_importance_pct": 83.89972734216323,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "bandgap_ev",
+          "mean_abs_shap": 0.15724803238681576,
+          "relative_importance_pct": 63.71289023722924,
+          "feature_is_categorical": 0
+        }
+      ]
+    },
+    {
+      "task": "task2a_97_within_paper",
+      "family": "ExtraTrees",
+      "target_unit": "control-relative delta_log1p",
+      "n_rows_explained": 97,
+      "n_source_features": 59,
+      "max_replay_abs_diff": 0.0,
+      "n_replay_exceeding_1e6": 0,
+      "max_additivity_abs_diff": 2.4868995751603507e-14,
+      "n_additivity_exceeding_1e5": 0,
+      "top5_features": [
+        {
+          "source_feature": "modifier_family",
+          "mean_abs_shap": 0.15460521212934095,
+          "relative_importance_pct": 100.0,
+          "feature_is_categorical": 1
+        },
+        {
+          "source_feature": "candidate_series_basis",
+          "mean_abs_shap": 0.12102396536883468,
+          "relative_importance_pct": 78.27935662840876,
+          "feature_is_categorical": 1
+        },
+        {
+          "source_feature": "medium_family",
+          "mean_abs_shap": 0.1203884811362574,
+          "relative_importance_pct": 77.86831988273576,
+          "feature_is_categorical": 1
+        },
+        {
+          "source_feature": "morphology_family",
+          "mean_abs_shap": 0.11441010326861303,
+          "relative_importance_pct": 74.00145292184513,
+          "feature_is_categorical": 1
+        },
+        {
+          "source_feature": "label_dose_basis",
+          "mean_abs_shap": 0.052638206836199075,
+          "relative_importance_pct": 34.0468514037952,
+          "feature_is_categorical": 1
+        }
+      ]
+    },
+    {
+      "task": "task2a_97_within_paper",
+      "family": "RandomForest",
+      "target_unit": "control-relative delta_log1p",
+      "n_rows_explained": 97,
+      "n_source_features": 59,
+      "max_replay_abs_diff": 0.0,
+      "n_replay_exceeding_1e6": 0,
+      "max_additivity_abs_diff": 4.440892098500626e-15,
+      "n_additivity_exceeding_1e5": 0,
+      "top5_features": [
+        {
+          "source_feature": "bandgap_ev",
+          "mean_abs_shap": 0.17316626856615835,
+          "relative_importance_pct": 99.99999999999999,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "bet_m2_g",
+          "mean_abs_shap": 0.07559592979494434,
+          "relative_importance_pct": 43.65511275428496,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "nanosheet_thickness_nm",
+          "mean_abs_shap": 0.04138338642288178,
+          "relative_importance_pct": 23.898064424175782,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "fs_series_dist_mid",
+          "mean_abs_shap": 0.03926772356513614,
+          "relative_importance_pct": 22.676312130692974,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "zis_electronegativity_mismatch",
+          "mean_abs_shap": 0.03896748968676327,
+          "relative_importance_pct": 22.502933169040194,
+          "feature_is_categorical": 0
+        }
+      ]
+    },
+    {
+      "task": "task2a_97_within_paper",
+      "family": "XGBoost",
+      "target_unit": "control-relative delta_log1p",
+      "n_rows_explained": 97,
+      "n_source_features": 59,
+      "max_replay_abs_diff": 0.0,
+      "n_replay_exceeding_1e6": 0,
+      "max_additivity_abs_diff": 1.0195508366450667e-06,
+      "n_additivity_exceeding_1e5": 0,
+      "top5_features": [
+        {
+          "source_feature": "bandgap_ev",
+          "mean_abs_shap": 0.22975217635484085,
+          "relative_importance_pct": 100.0,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "bet_m2_g",
+          "mean_abs_shap": 0.11229703111871693,
+          "relative_importance_pct": 48.87746131522155,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "pore_size_nm",
+          "mean_abs_shap": 0.07306638644940998,
+          "relative_importance_pct": 31.802260857177938,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "zis_electronegativity_mismatch",
+          "mean_abs_shap": 0.0692047248162406,
+          "relative_importance_pct": 30.121466492381483,
+          "feature_is_categorical": 0
+        },
+        {
+          "source_feature": "nanosheet_thickness_nm",
+          "mean_abs_shap": 0.056953573084589974,
+          "relative_importance_pct": 24.789133225283578,
+          "feature_is_categorical": 0
+        }
+      ]
+    },
+    {
+      "task": "task2a_97_within_paper",
+      "family": "SVR",
+      "target_unit": "control-relative delta_log1p",
+      "n_rows_explained": 97,
+      "n_source_features": 59,
+      "max_replay_abs_diff": 0.0,
+      "n_replay_exceeding_1e6": 0,
+      "max_additivity_abs_diff": 6.772360450213455e-15,
+      "n_additivity_exceeding_1e5": 0,
+      "top5_features": [
+        {
+          "source_feature": "modifier_family",
+          "mean_abs_shap": 0.7884908225356395,
+          "relative_importance_pct": 100.0,
+          "feature_is_categorical": 1
+        },
+        {
+          "source_feature": "candidate_series_basis",
+          "mean_abs_shap": 0.7483624315042494,
+          "relative_importance_pct": 94.91073454699894,
+          "feature_is_categorical": 1
+        },
+        {
+          "source_feature": "morphology_family",
+          "mean_abs_shap": 0.6598242584731833,
+          "relative_importance_pct": 83.68191989239791,
+          "feature_is_categorical": 1
+        },
+        {
+          "source_feature": "medium_family",
+          "mean_abs_shap": 0.6414046122839903,
+          "relative_importance_pct": 81.34585640722521,
+          "feature_is_categorical": 1
+        },
+        {
+          "source_feature": "protocol_family",
+          "mean_abs_shap": 0.5559692740222903,
+          "relative_importance_pct": 70.51055740057909,
+          "feature_is_categorical": 1
+        }
+      ]
+    }
+  ]
+}

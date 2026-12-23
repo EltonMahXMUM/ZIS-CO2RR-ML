@@ -1,0 +1,8 @@
+Unnamed: 0,co_rate_umol_gcat_h,log1p_co_rate,bet_m2_g,bandgap_ev,nanosheet_thickness_nm,pore_size_nm,pore_volume_cm3_g
+co_rate_umol_gcat_h,209,209,118,190,86,56,44
+log1p_co_rate,209,209,118,190,86,56,44
+bet_m2_g,118,118,118,105,52,48,22
+bandgap_ev,190,190,105,190,82,45,41
+nanosheet_thickness_nm,86,86,52,82,86,17,28
+pore_size_nm,56,56,48,45,17,56,17
+pore_volume_cm3_g,44,44,22,41,28,17,44

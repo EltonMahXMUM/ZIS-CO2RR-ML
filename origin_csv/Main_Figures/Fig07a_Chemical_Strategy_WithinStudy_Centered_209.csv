@@ -1,0 +1,7 @@
+strategy_label,records,papers,paper_balanced_obs_centered_log1p,paper_balanced_pred_centered_score,median_obs_rate_umol_gcat_h
+heterojunction_or_composite,51,12,0.330527980807355,0.3383833927453661,84.33
+dopant_or_lattice_modification,21,4,0.2741955357142983,0.1383599247345352,77.1233528125
+vacancy_heterojunction,4,1,0.2557621607256717,0.032157019599294,858.0
+unreported,78,11,-6.618459658980507e-17,-0.0110759072030701,19.714265
+physical_mixture,6,3,-0.0776056988265865,0.187679906982421,31.8
+pristine_host_control,19,14,-1.0419620750680352,-0.976984962345788,19.575

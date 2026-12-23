@@ -1,0 +1,4 @@
+confidence_tier,n_pairs,z_min,z_max,pairwise_acc_pct
+Low (z=0),216,0.0,0.0,50.0
+Mid (0<z≤0.17),216,0.0,0.1686,56.94
+High (z≥0.18),216,0.1817,8.6956,72.69

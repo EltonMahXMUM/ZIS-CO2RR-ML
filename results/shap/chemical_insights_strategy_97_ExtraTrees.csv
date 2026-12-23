@@ -1,0 +1,5 @@
+strategy_family,records,papers,paper_balanced_obs_dy,paper_balanced_pred_dy
+heterojunction_or_composite,57,14,1.4262685677545566,1.4849114414266744
+vacancy_heterojunction,4,1,1.319727433017868,1.6674954843246617
+dopant_or_lattice_modification,30,5,0.741233832331232,0.8174300992965475
+physical_mixture,6,3,0.1047268329957765,0.6732470560628352

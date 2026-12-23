@@ -1,0 +1,17 @@
+protocol_family,records,papers,paper_balanced_mean_log1p,median_of_paper_median_rate
+acetonitrile_teoa_with_cobpy,11,2,6.713878392962507,833.5885975
+slurry photoreactor,21,2,4.954273952475402,569.5555555000001
+generic_co2_photoreduction,25,5,4.67807829657017,137.45041650000002
+gas-solid,52,31,4.415978150581647,83.6
+gas-liquid,13,5,4.306779242690809,33.2
+liquid_teoa,21,4,3.904711817762749,55.6
+alcohol_coupled,3,1,3.86320104420885,31.8
+acetonitrile_teoa_without_cobpy,10,1,3.83867675244382,41.5571775
+gaseous_acetonitrile_teoa,6,1,3.8056305324926254,47.562118
+aqueous_bicarbonate_teoa,6,1,3.478139295237767,29.3670885
+benzyl_alcohol_dmf,10,1,3.432335214988705,34.3925235
+gas-solid with water-vapor source,4,1,2.9678236876663884,23.51706
+gas_solid_water_vapor,9,2,1.8509592627895848,7.44
+gas-solid photothermal,8,1,1.7142163618622577,6.065
+gas-solid externally heated photocatalysis,4,1,1.5760605368185443,3.86082
+gas-solid with water vapor,6,1,0.8921834217921328,0.955

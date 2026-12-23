@@ -1,0 +1,460 @@
+source_feature,feature_label,record_id,val,shap_value,tertile,modifier_family
+bandgap_ev,Optical bandgap (eV),HBR0030,2.61,0.0117189248374657,T3 (High),bi2moo6
+bandgap_ev,Optical bandgap (eV),HBR0031,2.61,0.0117189248374657,T3 (High),bi2moo6
+bandgap_ev,Optical bandgap (eV),HBR0032,2.61,0.0117189248374657,T3 (High),bi2moo6
+bandgap_ev,Optical bandgap (eV),HBR0033,2.61,-0.0028684448930466,T3 (High),bi2moo6
+bandgap_ev,Optical bandgap (eV),GA-R0023,2.56,0.0022042002655518,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0025,2.16,0.0011158068927243,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GA-R0026,2.16,0.0011158068927243,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GA-R0027,2.16,0.0011158068927243,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GA-R0028,2.16,0.0011158068927243,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GA-R0029,2.16,0.0011158068927243,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GA-R0031,2.16,0.0020051143564692,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GA-R0032,2.16,0.0020051143564692,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GA-R0033,2.16,0.0020051143564692,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GA-R0034,2.16,0.0020051143564692,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GA-R0035,2.16,0.0020051143564692,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GA-R0036,2.16,0.0020051143564692,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GA-R0037,2.16,0.0020051143564692,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GA-R0038,2.16,0.0020051143564692,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GA-R0039,2.16,0.0020051143564692,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GA-R0040,2.16,0.0020051143564692,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GA-R0041,2.16,0.0020051143564692,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GBM0025,2.7,-0.0005329696333827,T3 (High),y_dopant
+bandgap_ev,Optical bandgap (eV),GBM0026,2.7,-0.0005329696333827,T3 (High),y_dopant
+bandgap_ev,Optical bandgap (eV),GBM0027,2.7,-0.0005329696333827,T3 (High),y_dopant
+bandgap_ev,Optical bandgap (eV),GBM0028,2.7,-0.0005329696333827,T3 (High),y_dopant
+bandgap_ev,Optical bandgap (eV),HBR0163,2.7,-0.0005329696333827,T3 (High),y_dopant
+bandgap_ev,Optical bandgap (eV),HBR0176,1.27,0.0010559134850384,T1 (Low),cdin2s4
+bandgap_ev,Optical bandgap (eV),HBR0177,1.27,0.0010559134850384,T1 (Low),cdin2s4
+bandgap_ev,Optical bandgap (eV),HBR0178,1.27,0.0010559134850384,T1 (Low),cdin2s4
+bandgap_ev,Optical bandgap (eV),GA-R0097,2.39,0.0115355213394183,T2 (Mid),Yb
+bandgap_ev,Optical bandgap (eV),GA-R0131,2.51,0.0017879814326126,T2 (Mid),gC3N4
+bandgap_ev,Optical bandgap (eV),GA-R0143,2.25,0.0106458364095074,T1 (Low),WO3
+bandgap_ev,Optical bandgap (eV),GA-R0144,2.66,-0.0092423119548747,T3 (High),
+bandgap_ev,Optical bandgap (eV),GA-R0154,2.49,0.0070870270313115,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0204,2.49,0.0070870270313115,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0116,2.12,0.0141590960554818,T1 (Low),P_doped_ZIS
+bandgap_ev,Optical bandgap (eV),HBR0011,2.4,0.0004866126896729,T2 (Mid),tio2
+bandgap_ev,Optical bandgap (eV),HBR0012,2.4,0.0004723889585736,T2 (Mid),tio2
+bandgap_ev,Optical bandgap (eV),HBR0013,2.4,-0.0014110491010056,T2 (Mid),tio2
+bandgap_ev,Optical bandgap (eV),HBR0014,2.4,0.0004723889585736,T2 (Mid),tio2
+bandgap_ev,Optical bandgap (eV),HBR0016,1.84,0.0412332517575337,T1 (Low),tio2
+bandgap_ev,Optical bandgap (eV),GA-R0005,2.47,0.000516189397443,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0006,2.47,0.000516189397443,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0007,2.47,0.0097665746207516,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0008,2.47,0.0097665746207516,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0009,2.47,0.0097665746207516,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0010,2.47,0.0097665746207516,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GBM0013,2.29,0.0110132813988836,T1 (Low),in2o3
+bandgap_ev,Optical bandgap (eV),GBM0014,2.29,0.0110132813988836,T1 (Low),in2o3
+bandgap_ev,Optical bandgap (eV),HBR0157,2.29,0.0110132813988836,T1 (Low),in2o3
+bandgap_ev,Optical bandgap (eV),GBM0030,2.36,0.0078630230540457,T1 (Low),cof
+bandgap_ev,Optical bandgap (eV),GBM0031,2.36,0.0078630230540457,T1 (Low),cof
+bandgap_ev,Optical bandgap (eV),GBM0032,2.36,0.0078630230540457,T1 (Low),cof
+bandgap_ev,Optical bandgap (eV),GBM0033,2.36,0.0078630230540457,T1 (Low),cof
+bandgap_ev,Optical bandgap (eV),GBM0034,2.36,0.0078630230540457,T1 (Low),cof
+bandgap_ev,Optical bandgap (eV),GBM0035,2.36,0.0078630230540457,T1 (Low),cof
+bandgap_ev,Optical bandgap (eV),GBM0036,2.36,0.0078630230540457,T1 (Low),cof
+bandgap_ev,Optical bandgap (eV),GBM0037,2.36,0.0113901334351816,T1 (Low),cof
+bandgap_ev,Optical bandgap (eV),GBM0038,2.36,0.0113901334351816,T1 (Low),cof
+bandgap_ev,Optical bandgap (eV),GBM0040,2.36,0.0113901334351816,T1 (Low),cof
+bandgap_ev,Optical bandgap (eV),GBM0041,2.36,0.0113901334351816,T1 (Low),cof
+bandgap_ev,Optical bandgap (eV),HBR0119,2.36,0.0078630230540457,T1 (Low),cof
+bandgap_ev,Optical bandgap (eV),HBR0120,2.36,0.007877254281888,T1 (Low),cof
+bandgap_ev,Optical bandgap (eV),GA-R0095,2.44,-0.0033192901117238,T2 (Mid),COF
+bandgap_ev,Optical bandgap (eV),GA-R0101,2.72,-0.0113211896097729,T3 (High),
+bandgap_ev,Optical bandgap (eV),GA-R0108,2.41,-0.0002227333178242,T2 (Mid),COF
+bandgap_ev,Optical bandgap (eV),GA-R0109,2.6,-0.0110362806796946,T3 (High),CoPc
+bandgap_ev,Optical bandgap (eV),GA-R0129,2.76,-0.0145552543511137,T3 (High),
+bandgap_ev,Optical bandgap (eV),GA-R0161,2.65,-0.0127799444254514,T3 (High),
+bandgap_ev,Optical bandgap (eV),HBR0002,2.23,0.0269092550433485,T1 (Low),heterojunction_with_Cl_doped_CN
+bandgap_ev,Optical bandgap (eV),GA-R0001,2.8,-0.0058516430428262,T3 (High),
+bandgap_ev,Optical bandgap (eV),GA-R0002,2.22,-0.0176265803048924,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GA-R0003,2.22,-0.0176265803048924,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GA-R0004,2.22,-0.0176265803048924,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GA-R0019,2.27,-0.0049855746386669,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GA-R0020,2.27,-0.0111303777057728,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GA-R0021,2.48,0.0033629092241191,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0022,2.27,-0.0111303777057728,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GA-R0088,2.42,0.0008349015979807,T2 (Mid),CuS
+bandgap_ev,Optical bandgap (eV),GA-R0089,2.52,0.0038633497075559,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0091,2.7,-0.0012416169093082,T3 (High),gC3N4
+bandgap_ev,Optical bandgap (eV),GA-R0104,2.6,-0.0057887229088265,T3 (High),UiO-66
+bandgap_ev,Optical bandgap (eV),GA-R0106,2.51,-0.001626189410141,T2 (Mid),gC3N4
+bandgap_ev,Optical bandgap (eV),GA-R0110,2.65,0.0015953145596314,T3 (High),
+bandgap_ev,Optical bandgap (eV),GA-R0140,2.53,-0.0015000831727313,T2 (Mid),Pt
+bandgap_ev,Optical bandgap (eV),GA-R0151,2.65,0.000138781424581,T3 (High),In2O3
+bandgap_ev,Optical bandgap (eV),GA-R0179,2.42,0.0008349015979807,T2 (Mid),CuS
+bandgap_ev,Optical bandgap (eV),GA-R0180,2.42,0.0008349015979807,T2 (Mid),CuS
+bandgap_ev,Optical bandgap (eV),GA-R0181,2.42,0.0008349015979807,T2 (Mid),CuS
+bandgap_ev,Optical bandgap (eV),GA-R0182,2.42,0.0008349015979807,T2 (Mid),CuS
+bandgap_ev,Optical bandgap (eV),GA-R0183,2.42,0.0008349015979807,T2 (Mid),CuS
+bandgap_ev,Optical bandgap (eV),GA-R0184,2.42,0.0008349015979807,T2 (Mid),CuS
+bandgap_ev,Optical bandgap (eV),GA-R0185,2.42,0.0008349015979807,T2 (Mid),CuS
+bandgap_ev,Optical bandgap (eV),GA-R0186,2.42,0.0008349015979807,T2 (Mid),CuS
+bandgap_ev,Optical bandgap (eV),GA-R0187,2.6,-0.0061503349690694,T3 (High),PtCu
+bandgap_ev,Optical bandgap (eV),GA-R0188,2.6,-0.0061503349690694,T3 (High),PtCu
+bandgap_ev,Optical bandgap (eV),GA-R0189,2.6,-0.0061503349690694,T3 (High),PtCu
+bandgap_ev,Optical bandgap (eV),GA-R0190,2.6,-0.0058241925186478,T3 (High),
+bandgap_ev,Optical bandgap (eV),GA-R0191,2.6,-0.0057887229088265,T3 (High),UiO-66
+bandgap_ev,Optical bandgap (eV),HBR0053,2.7,-0.0018656095188403,T3 (High),g_c3n4_cufe2o4
+bandgap_ev,Optical bandgap (eV),HBR0054,2.7,-0.0018703317690062,T3 (High),g_c3n4_cufe2o4
+bandgap_ev,Optical bandgap (eV),HBR0055,2.7,-0.0022187947454623,T3 (High),g_c3n4_cufe2o4
+bandgap_ev,Optical bandgap (eV),HBR0056,2.7,-0.0018913236311036,T3 (High),g_c3n4_cufe2o4
+bandgap_ev,Optical bandgap (eV),HBR0057,2.7,-0.0017463502788547,T3 (High),cufe2o4
+bandgap_ev,Optical bandgap (eV),HBR0058,2.7,-0.0021531854300792,T3 (High),g_c3n4
+bandgap_ev,Optical bandgap (eV),HBR0059,2.72,-0.0027716085154949,T3 (High),co_dopant
+bandgap_ev,Optical bandgap (eV),HBR0060,2.72,-0.0027716085154949,T3 (High),co_dopant
+bandgap_ev,Optical bandgap (eV),HBR0061,2.72,-0.0017449449527702,T3 (High),co_dopant
+bandgap_ev,Optical bandgap (eV),HBR0062,2.72,-0.0027716085154949,T3 (High),co_dopant
+bandgap_ev,Optical bandgap (eV),HBR0063,2.72,-0.0027716085154949,T3 (High),co_dopant
+bandgap_ev,Optical bandgap (eV),HBR0160,2.71,-0.0041936406396759,T3 (High),cds
+bandgap_ev,Optical bandgap (eV),HBR0161,2.71,0.0016609487881568,T3 (High),cds
+bandgap_ev,Optical bandgap (eV),HBR0089,2.0,-0.0239396246727209,T1 (Low),in2o3
+bandgap_ev,Optical bandgap (eV),HBR0090,2.0,-0.0239396246727209,T1 (Low),in2o3
+bandgap_ev,Optical bandgap (eV),HBR0091,2.0,-0.0239396246727209,T1 (Low),in2o3
+bandgap_ev,Optical bandgap (eV),GA-R0053,2.53,-0.0157614714878915,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0054,2.53,0.0173891308683877,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0055,2.53,0.0173891308683877,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0056,2.53,0.0168696567069331,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0057,2.53,0.0173891308683877,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0058,2.53,0.0173891308683877,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0059,2.53,0.0168696567069331,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0060,2.53,0.0168696567069331,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0061,2.53,0.0168696567069331,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0062,2.53,0.0168696567069331,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0063,2.53,0.0168696567069331,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0064,2.53,0.0168696567069331,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),HBR0131,2.5,0.006333840946379,T2 (Mid),cds
+bandgap_ev,Optical bandgap (eV),HBR0132,2.5,0.006333840946379,T2 (Mid),cds
+bandgap_ev,Optical bandgap (eV),HBR0133,2.5,0.006333840946379,T2 (Mid),cds
+bandgap_ev,Optical bandgap (eV),HBR0134,2.5,0.006333840946379,T2 (Mid),cds
+bandgap_ev,Optical bandgap (eV),GA-R0118,2.16,-0.0074882048131739,T1 (Low),COF
+bandgap_ev,Optical bandgap (eV),GA-R0142,2.58,-0.001322804218394,T3 (High),
+bandgap_ev,Optical bandgap (eV),GA-R0156,2.2,-0.004156514397903,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GA-R0163,2.0,-0.0185222311009413,T1 (Low),gC3N4
+bandgap_ev,Optical bandgap (eV),GA-R0065,2.46,0.0027747402544183,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0066,2.46,0.0168770177683227,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0067,2.46,0.0168770177683227,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0068,2.46,0.0168770177683227,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),GA-R0069,2.46,0.0168770177683227,T2 (Mid),
+bandgap_ev,Optical bandgap (eV),HBR0027,2.0,0.0642825204122973,T1 (Low),bivo4
+bandgap_ev,Optical bandgap (eV),HBR0028,2.0,0.0642825204122973,T1 (Low),bivo4
+bandgap_ev,Optical bandgap (eV),HBR0029,2.0,0.0642825204122973,T1 (Low),bivo4
+bandgap_ev,Optical bandgap (eV),HBR0035,2.4,0.0023459309504664,T2 (Mid),tio2
+bandgap_ev,Optical bandgap (eV),HBR0036,2.4,0.0023015412464169,T2 (Mid),tio2
+bandgap_ev,Optical bandgap (eV),HBR0037,2.4,0.0023459309504664,T2 (Mid),tio2
+bandgap_ev,Optical bandgap (eV),HBR0038,2.4,0.0023459309504664,T2 (Mid),tio2
+bandgap_ev,Optical bandgap (eV),HBR0039,2.4,0.0023459309504664,T2 (Mid),tio2
+bandgap_ev,Optical bandgap (eV),GBM0007,2.57,-0.0049011963392612,T3 (High),er_dopant
+bandgap_ev,Optical bandgap (eV),GBM0008,2.57,-0.0049011963392612,T3 (High),er_dopant
+bandgap_ev,Optical bandgap (eV),GBM0009,2.57,-0.0049011963392612,T3 (High),er_dopant
+bandgap_ev,Optical bandgap (eV),GBM0010,2.57,-0.0049011963392612,T3 (High),er_dopant
+bandgap_ev,Optical bandgap (eV),HBR0098,2.57,-0.0049011963392612,T3 (High),er_dopant
+bandgap_ev,Optical bandgap (eV),HBR0099,2.57,-0.0049011963392612,T3 (High),er_dopant
+bandgap_ev,Optical bandgap (eV),HBR0100,2.42,0.0007084783104453,T2 (Mid),er_dopant
+bandgap_ev,Optical bandgap (eV),HBR0101,2.57,-0.0049011963392612,T3 (High),er_dopant
+bandgap_ev,Optical bandgap (eV),GA-R0090,2.6,-0.0103466908605302,T3 (High),CoPorphyrin
+bandgap_ev,Optical bandgap (eV),GA-R0093,2.66,-0.0098246781010825,T3 (High),CdS
+bandgap_ev,Optical bandgap (eV),GA-R0125,2.38,0.0051041324599469,T1 (Low),NHSiO2
+bandgap_ev,Optical bandgap (eV),GA-R0145,2.38,0.0049303608259351,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GA-R0152,0.6,0.1239245897867855,T1 (Low),
+bandgap_ev,Optical bandgap (eV),GA-R0159,2.76,-0.0068454217694247,T3 (High),Bi2S3
+bandgap_ev,Optical bandgap (eV),GA-R0165,2.69,-0.0097441462974963,T3 (High),CdS
+bandgap_ev,Optical bandgap (eV),GA-R0199,2.76,-0.0068454217694247,T3 (High),Bi2S3
+bandgap_ev,Optical bandgap (eV),GA-R0200,2.76,-0.0068454217694247,T3 (High),Bi2S3
+bandgap_ev,Optical bandgap (eV),GA-R0201,2.76,-0.0068454217694247,T3 (High),Bi2S3
+bandgap_ev,Optical bandgap (eV),GA-R0202,2.76,-0.0068454217694247,T3 (High),Bi2S3
+bandgap_ev,Optical bandgap (eV),GA-R0203,2.76,-0.0068454217694247,T3 (High),Bi2S3
+bandgap_ev,Optical bandgap (eV),GA-R0210,2.76,-0.0068454217694247,T3 (High),Bi2S3
+bandgap_ev,Optical bandgap (eV),GA-R0211,2.76,-0.0068454217694247,T3 (High),Bi2S3
+bandgap_ev,Optical bandgap (eV),GA-R0212,2.76,-0.0068454217694247,T3 (High),Bi2S3
+bandgap_ev,Optical bandgap (eV),GA-R0213,2.76,-0.0068454217694247,T3 (High),Bi2S3
+loading_fraction_clean,Loading fraction (wt/mol frac.),GBM0030,0.024,0.0460904738588494,T1 (Low),cof
+loading_fraction_clean,Loading fraction (wt/mol frac.),GBM0031,0.024,0.0460904738588494,T1 (Low),cof
+loading_fraction_clean,Loading fraction (wt/mol frac.),GBM0032,0.024,0.0460904738588494,T1 (Low),cof
+loading_fraction_clean,Loading fraction (wt/mol frac.),GBM0033,0.024,0.0460904738588494,T1 (Low),cof
+loading_fraction_clean,Loading fraction (wt/mol frac.),GBM0034,0.024,0.0460904738588494,T2 (Mid),cof
+loading_fraction_clean,Loading fraction (wt/mol frac.),GBM0035,0.024,0.0460904738588494,T2 (Mid),cof
+loading_fraction_clean,Loading fraction (wt/mol frac.),GBM0036,0.024,0.0460904738588494,T2 (Mid),cof
+loading_fraction_clean,Loading fraction (wt/mol frac.),GBM0037,0.024,0.0936173600308296,T2 (Mid),cof
+loading_fraction_clean,Loading fraction (wt/mol frac.),GBM0038,0.024,0.0936173600308296,T2 (Mid),cof
+loading_fraction_clean,Loading fraction (wt/mol frac.),GBM0040,0.024,0.0936173600308296,T2 (Mid),cof
+loading_fraction_clean,Loading fraction (wt/mol frac.),GBM0041,0.024,0.0936173600308296,T2 (Mid),cof
+loading_fraction_clean,Loading fraction (wt/mol frac.),HBR0119,0.024,0.0460904738588494,T2 (Mid),cof
+loading_fraction_clean,Loading fraction (wt/mol frac.),HBR0120,0.024,0.0454571306382517,T2 (Mid),cof
+loading_fraction_clean,Loading fraction (wt/mol frac.),GBM0017,0.03,0.0157337562505818,T2 (Mid),in_oh_3
+loading_fraction_clean,Loading fraction (wt/mol frac.),GBM0018,0.03,0.0157337562505818,T2 (Mid),in_oh_3
+loading_fraction_clean,Loading fraction (wt/mol frac.),GBM0019,0.03,0.0157337562505818,T2 (Mid),in_oh_3
+loading_fraction_clean,Loading fraction (wt/mol frac.),GBM0020,0.03,0.0157337562505818,T2 (Mid),in_oh_3
+loading_fraction_clean,Loading fraction (wt/mol frac.),GBM0021,0.03,0.0157337562505818,T2 (Mid),in_oh_3
+loading_fraction_clean,Loading fraction (wt/mol frac.),GBM0022,0.03,0.0157337562505818,T2 (Mid),in_oh_3
+loading_fraction_clean,Loading fraction (wt/mol frac.),GBM0023,0.03,0.0157337562505818,T3 (High),in_oh_3
+loading_fraction_clean,Loading fraction (wt/mol frac.),GBM0024,0.03,0.0157337562505818,T3 (High),in_oh_3
+loading_fraction_clean,Loading fraction (wt/mol frac.),HBR0086,0.03,0.0157337562505818,T3 (High),in_oh_3
+loading_fraction_clean,Loading fraction (wt/mol frac.),HBR0087,0.05,0.0133903885756212,T3 (High),in_oh_3
+loading_fraction_clean,Loading fraction (wt/mol frac.),GA-R0187,3.82,-0.0785465285392476,T3 (High),PtCu
+loading_fraction_clean,Loading fraction (wt/mol frac.),GA-R0188,3.95,-0.0785465285392476,T3 (High),PtCu
+loading_fraction_clean,Loading fraction (wt/mol frac.),GA-R0189,4.07,-0.0785465285392476,T3 (High),PtCu
+loading_fraction_clean,Loading fraction (wt/mol frac.),HBR0053,0.15,0.0186212412517441,T3 (High),g_c3n4_cufe2o4
+loading_fraction_clean,Loading fraction (wt/mol frac.),HBR0054,0.3,0.018631823962513,T3 (High),g_c3n4_cufe2o4
+loading_fraction_clean,Loading fraction (wt/mol frac.),HBR0055,0.05,0.0263042985160785,T3 (High),g_c3n4_cufe2o4
+loading_fraction_clean,Loading fraction (wt/mol frac.),HBR0056,0.5,0.0191828891423701,T3 (High),g_c3n4_cufe2o4
+loading_fraction_clean,Loading fraction (wt/mol frac.),HBR0057,0.02,0.030258694532103,T1 (Low),cufe2o4
+loading_fraction_clean,Loading fraction (wt/mol frac.),HBR0058,0.02,0.0303511888801622,T1 (Low),g_c3n4
+loading_fraction_clean,Loading fraction (wt/mol frac.),HBR0035,0.1,0.023523443103552,T3 (High),tio2
+loading_fraction_clean,Loading fraction (wt/mol frac.),HBR0036,0.02,0.0238886257215236,T1 (Low),tio2
+loading_fraction_clean,Loading fraction (wt/mol frac.),HBR0037,0.04,0.023523443103552,T3 (High),tio2
+loading_fraction_clean,Loading fraction (wt/mol frac.),HBR0038,0.06,0.023523443103552,T3 (High),tio2
+loading_fraction_clean,Loading fraction (wt/mol frac.),HBR0039,0.08,0.023523443103552,T3 (High),tio2
+loading_fraction_clean,Loading fraction (wt/mol frac.),GBM0007,0.002,0.0183784161320784,T1 (Low),er_dopant
+loading_fraction_clean,Loading fraction (wt/mol frac.),GBM0008,0.002,0.0183784161320784,T1 (Low),er_dopant
+loading_fraction_clean,Loading fraction (wt/mol frac.),GBM0009,0.002,0.0183784161320784,T1 (Low),er_dopant
+loading_fraction_clean,Loading fraction (wt/mol frac.),GBM0010,0.002,0.0183784161320784,T1 (Low),er_dopant
+loading_fraction_clean,Loading fraction (wt/mol frac.),HBR0098,0.002,0.0183784161320784,T1 (Low),er_dopant
+loading_fraction_clean,Loading fraction (wt/mol frac.),HBR0099,0.004,0.0183784161320784,T1 (Low),er_dopant
+loading_fraction_clean,Loading fraction (wt/mol frac.),HBR0100,0.006,0.0166384736503434,T1 (Low),er_dopant
+loading_fraction_clean,Loading fraction (wt/mol frac.),HBR0101,0.008,0.0183784161320784,T1 (Low),er_dopant
+bet_m2_g,BET surface area (m² g⁻¹),HBR0176,236.8,-0.0715718019503243,T3 (High),cdin2s4
+bet_m2_g,BET surface area (m² g⁻¹),HBR0177,236.8,-0.0715718019503243,T3 (High),cdin2s4
+bet_m2_g,BET surface area (m² g⁻¹),HBR0178,236.8,-0.0715718019503243,T3 (High),cdin2s4
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0143,86.34,0.0344911949123659,T2 (Mid),WO3
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0144,11.621,0.0407667929865692,T1 (Low),
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0116,44.6,0.0367682968718833,T1 (Low),P_doped_ZIS
+bet_m2_g,BET surface area (m² g⁻¹),HBR0011,85.3,0.0078095137751649,T2 (Mid),tio2
+bet_m2_g,BET surface area (m² g⁻¹),HBR0012,77.6,0.0080650313531027,T2 (Mid),tio2
+bet_m2_g,BET surface area (m² g⁻¹),HBR0013,73.2,0.003941523007319,T2 (Mid),tio2
+bet_m2_g,BET surface area (m² g⁻¹),HBR0014,81.0,0.0078916998644909,T2 (Mid),tio2
+bet_m2_g,BET surface area (m² g⁻¹),HBR0016,36.9,0.0131917037985651,T1 (Low),tio2
+bet_m2_g,BET surface area (m² g⁻¹),GBM0013,128.0,0.0294519610352571,T3 (High),in2o3
+bet_m2_g,BET surface area (m² g⁻¹),GBM0014,128.0,0.0294519610352571,T3 (High),in2o3
+bet_m2_g,BET surface area (m² g⁻¹),HBR0157,128.0,0.0294519610352571,T3 (High),in2o3
+bet_m2_g,BET surface area (m² g⁻¹),GBM0030,55.66,0.0009627477102835,T1 (Low),cof
+bet_m2_g,BET surface area (m² g⁻¹),GBM0031,55.66,0.0009627477102835,T1 (Low),cof
+bet_m2_g,BET surface area (m² g⁻¹),GBM0032,55.66,0.0009627477102835,T1 (Low),cof
+bet_m2_g,BET surface area (m² g⁻¹),GBM0033,55.66,0.0009627477102835,T1 (Low),cof
+bet_m2_g,BET surface area (m² g⁻¹),GBM0034,55.66,0.0009627477102835,T1 (Low),cof
+bet_m2_g,BET surface area (m² g⁻¹),GBM0035,55.66,0.0009627477102835,T1 (Low),cof
+bet_m2_g,BET surface area (m² g⁻¹),GBM0036,55.66,0.0009627477102835,T1 (Low),cof
+bet_m2_g,BET surface area (m² g⁻¹),GBM0037,55.66,0.0082287306497278,T1 (Low),cof
+bet_m2_g,BET surface area (m² g⁻¹),GBM0038,55.66,0.0082287306497278,T1 (Low),cof
+bet_m2_g,BET surface area (m² g⁻¹),GBM0040,55.66,0.0082287306497278,T1 (Low),cof
+bet_m2_g,BET surface area (m² g⁻¹),GBM0041,55.66,0.0082287306497278,T1 (Low),cof
+bet_m2_g,BET surface area (m² g⁻¹),HBR0119,55.66,0.0009627477102835,T1 (Low),cof
+bet_m2_g,BET surface area (m² g⁻¹),HBR0120,85.7,-0.0020894686774143,T2 (Mid),cof
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0095,911.66,-0.0747952528642904,T3 (High),COF
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0109,61.66,0.0104172475583505,T2 (Mid),CoPc
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0129,136.7,0.0059645156758699,T3 (High),
+bet_m2_g,BET surface area (m² g⁻¹),HBR0002,122.0,0.0293390725248619,T2 (Mid),heterojunction_with_Cl_doped_CN
+bet_m2_g,BET surface area (m² g⁻¹),HBR0003,106.0,0.0241053267094475,T2 (Mid),heterojunction_with_Cl_doped_CN
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0019,60.3,0.0756014030212892,T1 (Low),
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0020,60.3,0.0431136140721141,T1 (Low),
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0021,41.8,0.0462944999029319,T1 (Low),
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0022,60.3,0.0431136140721141,T1 (Low),
+bet_m2_g,BET surface area (m² g⁻¹),GBM0017,70.059,0.0188260502166548,T2 (Mid),in_oh_3
+bet_m2_g,BET surface area (m² g⁻¹),GBM0018,70.059,0.0188260502166548,T2 (Mid),in_oh_3
+bet_m2_g,BET surface area (m² g⁻¹),GBM0019,70.059,0.0188260502166548,T2 (Mid),in_oh_3
+bet_m2_g,BET surface area (m² g⁻¹),GBM0020,70.059,0.0188260502166548,T2 (Mid),in_oh_3
+bet_m2_g,BET surface area (m² g⁻¹),GBM0021,70.059,0.0188260502166548,T2 (Mid),in_oh_3
+bet_m2_g,BET surface area (m² g⁻¹),GBM0022,70.059,0.0188260502166548,T2 (Mid),in_oh_3
+bet_m2_g,BET surface area (m² g⁻¹),GBM0023,70.059,0.0188260502166548,T2 (Mid),in_oh_3
+bet_m2_g,BET surface area (m² g⁻¹),GBM0024,70.059,0.0188260502166548,T2 (Mid),in_oh_3
+bet_m2_g,BET surface area (m² g⁻¹),HBR0086,70.059,0.0188260502166548,T2 (Mid),in_oh_3
+bet_m2_g,BET surface area (m² g⁻¹),HBR0087,95.855,0.0185584156071543,T2 (Mid),in_oh_3
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0104,810.9,-0.2009050675794193,T3 (High),UiO-66
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0126,181.3845,0.0171253046502824,T3 (High),TiO2
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0187,810.9,-0.18412151983006,T3 (High),PtCu
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0188,810.9,-0.18412151983006,T3 (High),PtCu
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0189,810.9,-0.18412151983006,T3 (High),PtCu
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0190,810.9,-0.2028583867012928,T3 (High),
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0191,810.9,-0.2009050675794193,T3 (High),UiO-66
+bet_m2_g,BET surface area (m² g⁻¹),HBR0059,125.4,0.0363034359400239,T3 (High),co_dopant
+bet_m2_g,BET surface area (m² g⁻¹),HBR0060,125.4,0.0363034359400239,T3 (High),co_dopant
+bet_m2_g,BET surface area (m² g⁻¹),HBR0061,125.4,0.0375597357896112,T3 (High),co_dopant
+bet_m2_g,BET surface area (m² g⁻¹),HBR0062,125.4,0.0363034359400239,T3 (High),co_dopant
+bet_m2_g,BET surface area (m² g⁻¹),HBR0063,125.4,0.0363034359400239,T3 (High),co_dopant
+bet_m2_g,BET surface area (m² g⁻¹),HBR0089,131.8,0.0205894934156847,T3 (High),in2o3
+bet_m2_g,BET surface area (m² g⁻¹),HBR0090,131.8,0.0205894934156847,T3 (High),in2o3
+bet_m2_g,BET surface area (m² g⁻¹),HBR0091,131.8,0.0205894934156847,T3 (High),in2o3
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0053,171.6381,0.0466077543795804,T3 (High),
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0054,171.6381,0.0312211056724281,T3 (High),
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0055,171.6381,0.0312211056724281,T3 (High),
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0056,237.3724,0.0281561315482371,T3 (High),
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0057,171.6381,0.0312211056724281,T3 (High),
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0058,171.6381,0.0312211056724281,T3 (High),
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0059,237.3724,0.0281561315482371,T3 (High),
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0060,237.3724,0.0281561315482371,T3 (High),
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0061,237.3724,0.0281561315482371,T3 (High),
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0062,237.3724,0.0281561315482371,T3 (High),
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0063,237.3724,0.0281561315482371,T3 (High),
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0064,237.3724,0.0281561315482371,T3 (High),
+bet_m2_g,BET surface area (m² g⁻¹),HBR0131,15.0,0.0166805696859237,T1 (Low),cds
+bet_m2_g,BET surface area (m² g⁻¹),HBR0132,15.0,0.0166805696859237,T1 (Low),cds
+bet_m2_g,BET surface area (m² g⁻¹),HBR0133,15.0,0.0166805696859237,T1 (Low),cds
+bet_m2_g,BET surface area (m² g⁻¹),HBR0134,15.0,0.0166805696859237,T1 (Low),cds
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0118,68.84,0.0173214498271533,T2 (Mid),COF
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0156,17.71,0.0235255290945814,T1 (Low),
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0065,85.4,0.0236935641449174,T2 (Mid),
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0066,62.2,0.0563001387261227,T2 (Mid),
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0067,62.2,0.0563001387261227,T2 (Mid),
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0068,62.2,0.0563001387261227,T2 (Mid),
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0069,62.2,0.0563001387261227,T2 (Mid),
+bet_m2_g,BET surface area (m² g⁻¹),GBM0007,68.23,0.0308134414230109,T2 (Mid),er_dopant
+bet_m2_g,BET surface area (m² g⁻¹),GBM0008,68.23,0.0308134414230109,T2 (Mid),er_dopant
+bet_m2_g,BET surface area (m² g⁻¹),GBM0009,68.23,0.0308134414230109,T2 (Mid),er_dopant
+bet_m2_g,BET surface area (m² g⁻¹),GBM0010,68.23,0.0308134414230109,T2 (Mid),er_dopant
+bet_m2_g,BET surface area (m² g⁻¹),HBR0098,68.23,0.0308134414230109,T2 (Mid),er_dopant
+bet_m2_g,BET surface area (m² g⁻¹),HBR0099,68.23,0.0308134414230109,T2 (Mid),er_dopant
+bet_m2_g,BET surface area (m² g⁻¹),HBR0100,68.23,0.0299278657992746,T2 (Mid),er_dopant
+bet_m2_g,BET surface area (m² g⁻¹),HBR0101,68.23,0.0308134414230109,T2 (Mid),er_dopant
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0090,37.6,0.0352846509421902,T1 (Low),CoPorphyrin
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0159,10.0,0.0325984143235901,T1 (Low),Bi2S3
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0165,90.0,0.0266042146773573,T2 (Mid),CdS
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0199,10.0,0.0325984143235901,T1 (Low),Bi2S3
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0200,10.0,0.0325984143235901,T1 (Low),Bi2S3
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0201,10.0,0.0325984143235901,T1 (Low),Bi2S3
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0202,10.0,0.0325984143235901,T1 (Low),Bi2S3
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0203,10.0,0.0325984143235901,T1 (Low),Bi2S3
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0210,10.0,0.0325984143235901,T1 (Low),Bi2S3
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0211,10.0,0.0325984143235901,T1 (Low),Bi2S3
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0212,10.0,0.0325984143235901,T1 (Low),Bi2S3
+bet_m2_g,BET surface area (m² g⁻¹),GA-R0213,10.0,0.0325984143235901,T1 (Low),Bi2S3
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0030,0.763650794,0.0040850013508234,T3 (High),bi2moo6
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0031,0.763650794,0.0040850013508234,T3 (High),bi2moo6
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0032,0.763650794,0.0040850013508234,T3 (High),bi2moo6
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0033,0.763650794,0.002437330167994,T3 (High),bi2moo6
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),GBM0025,0.998571429,0.0086167782157247,T3 (High),y_dopant
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),GBM0026,0.998571429,0.0086167782157247,T3 (High),y_dopant
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),GBM0027,0.998571429,0.0086167782157247,T3 (High),y_dopant
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),GBM0028,0.998571429,0.0086167782157247,T3 (High),y_dopant
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0163,0.998571429,0.0086167782157247,T3 (High),y_dopant
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0176,0.005714286,-0.0013420605670267,T1 (Low),cdin2s4
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0177,0.005714286,-0.0013420605670267,T1 (Low),cdin2s4
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0178,0.005714286,-0.0013420605670267,T1 (Low),cdin2s4
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0011,0.588095238,-0.0147685922437367,T2 (Mid),tio2
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0012,0.588095238,-0.0151597256911837,T2 (Mid),tio2
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0013,0.588095238,-0.0093988336756094,T2 (Mid),tio2
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0014,0.588095238,-0.0147676322466687,T2 (Mid),tio2
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0016,0.588095238,-0.0117408578154244,T2 (Mid),tio2
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),GBM0013,0.557428571,-0.0063138296748803,T2 (Mid),in2o3
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),GBM0014,0.557428571,-0.0063138296748803,T2 (Mid),in2o3
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0157,0.557428571,-0.0063138296748803,T2 (Mid),in2o3
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0001,0.611428571,-0.0133094431336543,T2 (Mid),heterojunction_with_Cl_doped_CN
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0002,0.611428571,-0.0094721322425785,T3 (High),heterojunction_with_Cl_doped_CN
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0003,0.611428571,-0.0095515312524787,T3 (High),heterojunction_with_Cl_doped_CN
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),GBM0017,0.452857143,0.0272104998907693,T1 (Low),in_oh_3
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),GBM0018,0.452857143,0.0272104998907693,T1 (Low),in_oh_3
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),GBM0019,0.452857143,0.0272104998907693,T1 (Low),in_oh_3
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),GBM0020,0.452857143,0.0272104998907693,T1 (Low),in_oh_3
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),GBM0021,0.452857143,0.0272104998907693,T1 (Low),in_oh_3
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),GBM0022,0.452857143,0.0272104998907693,T1 (Low),in_oh_3
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),GBM0023,0.452857143,0.0272104998907693,T1 (Low),in_oh_3
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),GBM0024,0.452857143,0.0272104998907693,T1 (Low),in_oh_3
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0086,0.452857143,0.0272104998907693,T1 (Low),in_oh_3
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0087,0.452857143,0.0280588422092342,T2 (Mid),in_oh_3
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0053,0.576428571,-0.0091178833962558,T2 (Mid),g_c3n4_cufe2o4
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0054,0.576428571,-0.0091178833962558,T2 (Mid),g_c3n4_cufe2o4
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0055,0.576428571,-0.0082296967877098,T2 (Mid),g_c3n4_cufe2o4
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0056,0.576428571,-0.0091178833962558,T2 (Mid),g_c3n4_cufe2o4
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0057,0.541428571,-0.0049753033138791,T2 (Mid),cufe2o4
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0058,0.611428571,-0.008349389440558,T3 (High),g_c3n4
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0059,0.338571429,0.0572278147742522,T1 (Low),co_dopant
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0060,0.338571429,0.0572278147742522,T1 (Low),co_dopant
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0061,0.338571429,0.0569780334798381,T1 (Low),co_dopant
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0062,0.338571429,0.0572278147742522,T1 (Low),co_dopant
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0063,0.338571429,0.0572278147742522,T1 (Low),co_dopant
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0160,0.083571429,0.2254325055923681,T1 (Low),cds
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0161,0.083571429,0.2151448437326427,T1 (Low),cds
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0089,0.557428571,-0.0021842789602542,T2 (Mid),in2o3
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0090,0.557428571,-0.0021842789602542,T2 (Mid),in2o3
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0091,0.557428571,-0.0021842789602542,T2 (Mid),in2o3
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0131,0.083571429,0.2161313449919638,T1 (Low),cds
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0132,0.083571429,0.2161313449919638,T1 (Low),cds
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0133,0.083571429,0.2161313449919638,T1 (Low),cds
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0134,0.083571429,0.2161313449919638,T1 (Low),cds
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0027,0.683095238,-0.0143614010123888,T3 (High),bivo4
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0028,0.683095238,-0.0143614010123888,T3 (High),bivo4
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0029,0.683095238,-0.0143614010123888,T3 (High),bivo4
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0035,0.588095238,-0.0094144006363389,T2 (Mid),tio2
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0036,0.588095238,-0.0094140234297238,T2 (Mid),tio2
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0037,0.588095238,-0.0094144006363389,T2 (Mid),tio2
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0038,0.588095238,-0.0094144006363389,T2 (Mid),tio2
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0039,0.588095238,-0.0094144006363389,T2 (Mid),tio2
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),GBM0007,0.978571429,-0.0206139379342741,T3 (High),er_dopant
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),GBM0008,0.978571429,-0.0206139379342741,T3 (High),er_dopant
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),GBM0009,0.978571429,-0.0206139379342741,T3 (High),er_dopant
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),GBM0010,0.978571429,-0.0206139379342741,T3 (High),er_dopant
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0098,0.978571429,-0.0206139379342741,T3 (High),er_dopant
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0099,0.978571429,-0.0206139379342741,T3 (High),er_dopant
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0100,0.978571429,-0.0204055935351082,T3 (High),er_dopant
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),HBR0101,0.978571429,-0.0206139379342741,T3 (High),er_dopant
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0030,24.0,0.0001120729542159,T2 (Mid),bi2moo6
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0031,24.0,0.0001120729542159,T2 (Mid),bi2moo6
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0032,24.0,0.0001120729542159,T2 (Mid),bi2moo6
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0033,24.0,-0.0059060697337006,T2 (Mid),bi2moo6
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),GBM0025,72.0,0.0055701799561415,T3 (High),y_dopant
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),GBM0026,72.0,0.0055701799561415,T3 (High),y_dopant
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),GBM0027,72.0,0.0055701799561415,T3 (High),y_dopant
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),GBM0028,72.0,0.0055701799561415,T3 (High),y_dopant
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0163,72.0,0.0055701799561415,T3 (High),y_dopant
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0176,3.142857143,0.0115486539911925,T1 (Low),cdin2s4
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0177,3.142857143,0.0115486539911925,T1 (Low),cdin2s4
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0178,3.142857143,0.0115486539911925,T1 (Low),cdin2s4
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0011,20.66666667,-0.0062014543081163,T1 (Low),tio2
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0012,20.66666667,-0.0068349838802622,T1 (Low),tio2
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0013,20.66666667,-0.0056018966611859,T1 (Low),tio2
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0014,20.66666667,-0.0064652113077547,T1 (Low),tio2
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0016,20.66666667,-0.0067867353657105,T1 (Low),tio2
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),GBM0013,21.6,0.0025470916792609,T2 (Mid),in2o3
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),GBM0014,21.6,0.0025470916792609,T2 (Mid),in2o3
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0157,21.6,0.0025470916792609,T2 (Mid),in2o3
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0001,44.85714286,-0.0150678526438472,T2 (Mid),heterojunction_with_Cl_doped_CN
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0002,44.85714286,-0.0127989941331585,T2 (Mid),heterojunction_with_Cl_doped_CN
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0003,44.85714286,-0.0142360168515619,T2 (Mid),heterojunction_with_Cl_doped_CN
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),GBM0017,56.14285714,0.011134230286327,T3 (High),in_oh_3
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),GBM0018,56.14285714,0.011134230286327,T3 (High),in_oh_3
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),GBM0019,56.14285714,0.011134230286327,T3 (High),in_oh_3
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),GBM0020,56.14285714,0.011134230286327,T3 (High),in_oh_3
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),GBM0021,56.14285714,0.011134230286327,T3 (High),in_oh_3
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),GBM0022,56.14285714,0.011134230286327,T3 (High),in_oh_3
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),GBM0023,56.14285714,0.011134230286327,T3 (High),in_oh_3
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),GBM0024,56.14285714,0.011134230286327,T3 (High),in_oh_3
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0086,56.14285714,0.011134230286327,T3 (High),in_oh_3
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0087,56.14285714,0.0102331598732569,T3 (High),in_oh_3
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0053,34.28571429,-0.004240997323141,T2 (Mid),g_c3n4_cufe2o4
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0054,34.28571429,-0.004240997323141,T2 (Mid),g_c3n4_cufe2o4
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0055,34.28571429,-0.004234917343036,T2 (Mid),g_c3n4_cufe2o4
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0056,34.28571429,-0.004240997323141,T2 (Mid),g_c3n4_cufe2o4
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0057,23.71428571,-0.0016877819980492,T2 (Mid),cufe2o4
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0058,44.85714286,-0.0058867091799505,T2 (Mid),g_c3n4
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0059,8.0,0.0511672699699767,T1 (Low),co_dopant
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0060,8.0,0.0511672699699767,T1 (Low),co_dopant
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0061,8.0,0.0517286866951835,T1 (Low),co_dopant
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0062,8.0,0.0511672699699767,T1 (Low),co_dopant
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0063,8.0,0.0511672699699767,T1 (Low),co_dopant
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0160,6.5,0.0455178048913525,T1 (Low),cds
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0161,6.5,0.0463233448662362,T1 (Low),cds
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0089,21.6,0.0029666518156518,T2 (Mid),in2o3
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0090,21.6,0.0029666518156518,T2 (Mid),in2o3
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0091,21.6,0.0029666518156518,T2 (Mid),in2o3
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0131,6.5,0.0464933505876682,T1 (Low),cds
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0132,6.5,0.0464933505876682,T1 (Low),cds
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0133,6.5,0.0464933505876682,T1 (Low),cds
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0134,6.5,0.0464933505876682,T1 (Low),cds
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0027,23.83333333,-0.0078557083758147,T2 (Mid),bivo4
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0028,23.83333333,-0.0078557083758147,T2 (Mid),bivo4
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0029,23.83333333,-0.0078557083758147,T2 (Mid),bivo4
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0035,20.66666667,-0.0028519453393565,T1 (Low),tio2
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0036,20.66666667,-0.0028666229706531,T1 (Low),tio2
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0037,20.66666667,-0.0028519453393565,T1 (Low),tio2
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0038,20.66666667,-0.0028519453393565,T1 (Low),tio2
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0039,20.66666667,-0.0028519453393565,T2 (Mid),tio2
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),GBM0007,71.0,-0.0147977147493445,T3 (High),er_dopant
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),GBM0008,71.0,-0.0147977147493445,T3 (High),er_dopant
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),GBM0009,71.0,-0.0147977147493445,T3 (High),er_dopant
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),GBM0010,71.0,-0.0147977147493445,T3 (High),er_dopant
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0098,71.0,-0.0147977147493445,T3 (High),er_dopant
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0099,71.0,-0.0147977147493445,T3 (High),er_dopant
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0100,71.0,-0.0151929051425826,T3 (High),er_dopant
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),HBR0101,71.0,-0.0147977147493445,T3 (High),er_dopant

@@ -1,0 +1,64 @@
+column,feature_class,unit,definition,n_observed_209,coverage_209,varying_papers_209_of_57,n_observed_97,coverage_97,varying_papers_97_of_18
+bandgap_ev,Characterization,eV,Reported optical bandgap,190,0.9091,6,85,0.8763,2
+bet_m2_g,Characterization,m^2 g^-1,Reported BET specific surface area,118,0.5646,7,61,0.6289,4
+nanosheet_thickness_nm,Characterization,nm,Reported nanosheet thickness,86,0.4115,0,51,0.5258,0
+pore_size_nm,Characterization,nm,Reported pore size,56,0.2679,0,42,0.433,0
+pore_volume_cm3_g,Characterization,cm^3 g^-1,Reported pore volume,44,0.2105,0,20,0.2062,0
+is_pristine_or_host_control,Composition/Design,binary,"1 if unmodified pristine host control, 0 otherwise",101,0.4833,14,0,,0
+has_modifier,Composition/Design,binary,"1 if host carries a dopant, cocatalyst, or heterojunction partner",161,0.7703,14,97,1.0,0
+modifier_component_count,Composition/Design,count,Number of distinct modification components,202,0.9665,15,97,1.0,0
+has_sulfur_vacancy_design,Composition/Design,binary,Explicit sulfur-vacancy engineering indicator,161,0.7703,3,97,1.0,2
+has_dopant_design,Composition/Design,binary,Explicit elemental doping indicator,161,0.7703,3,97,1.0,1
+has_heterojunction_design,Composition/Design,binary,Explicit heterojunction/composite indicator,161,0.7703,11,97,1.0,1
+is_physical_mixture,Composition/Design,binary,Physical mixture control indicator,101,0.4833,3,97,1.0,3
+zis_electronegativity_mismatch,Composition/Design,Pauling,"|mean X_modifier - mean X_ZnIn2S4|; 0 only for pristine host, NaN if modifier formula unavailable",88,0.4211,14,84,0.866,0
+zis_covalent_radius_mismatch,Composition/Design,pm,"|mean r_cov,modifier - mean r_cov,ZnIn2S4|; 0 only for pristine host, NaN if unavailable",88,0.4211,14,84,0.866,0
+modifier_magpie_mean_number,Composition/Design,dimensionless,Stoichiometric mean atomic number of modifier,69,0.3301,1,84,0.866,0
+modifier_magpie_avg_dev_number,Composition/Design,dimensionless,Mean absolute deviation of modifier atomic number,69,0.3301,1,84,0.866,0
+modifier_magpie_mean_atomicweight,Composition/Design,u,Stoichiometric mean atomic weight of modifier,69,0.3301,1,84,0.866,0
+modifier_magpie_mean_covalentradius,Composition/Design,pm,Stoichiometric mean covalent radius of modifier,69,0.3301,1,84,0.866,0
+modifier_magpie_mean_electronegativity,Composition/Design,Pauling,Stoichiometric mean Pauling electronegativity of modifier,69,0.3301,1,84,0.866,0
+modifier_magpie_mean_nvalence,Composition/Design,electrons,Stoichiometric mean valence electron count of modifier,69,0.3301,1,84,0.866,0
+modifier_magpie_mean_nunfilled,Composition/Design,electrons,Stoichiometric mean unfilled valence orbitals of modifier,69,0.3301,1,84,0.866,0
+loading_fraction_clean,Composition/Design,fraction,"Explicit mass/molar percentage or ratio fraction; 0 only for pristine host, NaN when unreported",64,0.3062,6,0,,0
+loading_weighted_en_mismatch_clean,Composition/Design,Pauling,loading_fraction * zis_electronegativity_mismatch; NaN whenever loading or modifier formula is missing,48,0.2297,4,31,0.3196,5
+strategy_family,Material Category,nominal,"Broad modification strategy (heterojunction, dopant, vacancy-heterojunction, physical mixture, pristine)",101,0.4833,14,97,1.0,5
+morphology_family,Material Category,nominal,Reported nanostructure morphology class,181,0.866,5,97,1.0,0
+modifier_family,Material Category,nominal,Encoded modifier/partner family,147,0.7033,16,97,1.0,0
+catalyst_mass_mg,Protocol/Condition,mg,Photocatalyst mass charged in reactor,178,0.8517,0,84,0.866,0
+liquid_volume_ml,Protocol/Condition,mL,Liquid reaction-medium volume,120,0.5742,0,76,0.7835,0
+temperature_c,Protocol/Condition,deg C,Reported reaction temperature,203,0.9713,1,91,0.9381,0
+reaction_duration_h,Protocol/Condition,h,Reported irradiation/measurement duration,209,1.0,0,97,1.0,2
+lamp_power_w,Protocol/Condition,W,Nominal lamp electrical power,203,0.9713,0,94,0.9691,0
+cutoff_nm,Protocol/Condition,nm,Optical long-pass cutoff filter wavelength,91,0.4354,0,54,0.5567,0
+irradiance_mw_cm2,Protocol/Condition,mW cm^-2,Reported incident optical irradiance,47,0.2249,0,33,0.3402,0
+catalyst_concentration_g_l,Protocol/Condition,g L^-1,catalyst_mass_mg / liquid_volume_ml,120,0.5742,0,76,0.7835,0
+cutoff_photon_energy_ev,Protocol/Condition,eV,1239.841984 / cutoff_nm (cutoff photon-energy equivalent),91,0.4354,0,54,0.5567,0
+gas_phase_or_vapor_flag,Protocol/Condition,binary,"1 for gas-solid / water-vapor operation, 0 for liquid suspension",101,0.4833,0,97,1.0,0
+visible_light_flag,Protocol/Condition,binary,1 if visible-light cutoff applied,101,0.4833,0,97,1.0,0
+full_or_solar_spectrum_flag,Protocol/Condition,binary,1 if full-spectrum Xe or simulated solar illumination,101,0.4833,0,97,1.0,0
+has_cobpy_cocatalyst,Protocol/Condition,binary,1 if homogeneous [Co(bpy)3]2+ molecular cocatalyst is present,101,0.4833,0,97,1.0,0
+alcohol_coupled_flag,Protocol/Condition,binary,1 if CO2 reduction is coupled to selective alcohol oxidation,101,0.4833,0,97,1.0,0
+protocol_family,Protocol/Condition,nominal,Grouped photocatalytic reaction-protocol family,209,1.0,3,97,1.0,2
+medium_family,Protocol/Condition,nominal,Grouped solvent / reaction-medium family,101,0.4833,1,97,1.0,1
+sacrificial_agent_family,Protocol/Condition,nominal,Grouped electron-donor / sacrificial-agent family,82,0.3923,0,74,0.7629,0
+particle_size_nm,Characterization,nm,Reported particle size,0,,0,37,0.3814,0
+co2_uptake_cm3_g,Characterization,cm^3 g^-1,Reported CO2 adsorption capacity,0,,0,13,0.134,0
+delta_bandgap_ev,Control-relative char.,eV,Candidate minus matched-control optical bandgap,0,,0,85,0.8763,2
+delta_bet_m2_g,Control-relative char.,m^2 g^-1,Candidate minus matched-control BET surface area,0,,0,61,0.6289,4
+candidate_loading_fraction,Composition/Design,fraction,Explicit percentage or ratio loading fraction in matched cohort; NaN when unreported,0,,0,44,0.4536,6
+chem_mean_Z,Composition/Design,dimensionless,Whole-catalyst formula mean atomic number,0,,0,43,0.4433,0
+chem_mean_X,Composition/Design,Pauling,Whole-catalyst formula mean Pauling electronegativity,0,,0,43,0.4433,0
+chem_X_span,Composition/Design,Pauling,Whole-catalyst formula electronegativity span,0,,0,43,0.4433,0
+modifier_magpie_avg_dev_atomicweight,Composition/Design,u,Mean absolute deviation of modifier atomic weight,0,,0,84,0.866,0
+modifier_magpie_avg_dev_covalentradius,Composition/Design,pm,Mean absolute deviation of modifier covalent radius,0,,0,84,0.866,0
+modifier_magpie_avg_dev_electronegativity,Composition/Design,Pauling,Mean absolute deviation of modifier Pauling electronegativity,0,,0,84,0.866,0
+candidate_series_value,Series Metadata (Ablation Only),basis-specific,Reported or label-parsed series coordinate,0,,0,87,0.8969,17
+candidate_series_log1p,Series Metadata (Ablation Only),dimensionless,"ln(1 + max(candidate_series_value, 0))",0,,0,87,0.8969,17
+label_numeric_count,Series Metadata (Ablation Only),count,Heuristic numeric token count from sample label,0,,0,97,1.0,4
+label_is_physical_mixture,Series Metadata (Ablation Only),binary,Label contains physical-mixture keyword,0,,0,97,1.0,2
+label_has_molecular_cocatalyst,Series Metadata (Ablation Only),binary,Label contains Co(bpy) keyword,0,,0,97,1.0,1
+label_has_vacancy_marker,Series Metadata (Ablation Only),binary,Label contains sulfur-vacancy keyword,0,,0,97,1.0,2
+label_has_calcination_marker,Series Metadata (Ablation Only),binary,Label contains calcination/annealing keyword,0,,0,97,1.0,0
+label_dose_basis,Series Metadata (Ablation Only),nominal,Label-derived dose notation basis,0,,0,80,0.8247,0
+candidate_series_basis,Series Metadata (Ablation Only),nominal,"Basis of series coordinate (percent, precursor_mass_g, ratio, suffix, etc.)",0,,0,83,0.8557,0

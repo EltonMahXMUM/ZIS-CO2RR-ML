@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset or codebase, please cite the accompanying manuscript."
+title: "ZnIn2S4 Photocatalytic CO2-to-CO Machine-Learning Benchmark and Reproducibility Archive"
+type: software
+version: 1.0.0
+date-released: 2026-12-17
+license: MIT
+authors:
+  - family-names: Mah
+    given-names: Elton Song-Zhe
+  - family-names: Ong
+    given-names: Wee-Jun
+keywords:
+  - ZnIn2S4
+  - photocatalytic CO2 reduction
+  - machine learning
+  - leave-paper-out validation
+  - SHAP
+  - applicability domain

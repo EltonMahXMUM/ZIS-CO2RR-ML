@@ -1,0 +1,10 @@
+numpy==1.26.4
+scipy==1.14.1
+pandas==2.2.3
+scikit-learn==1.6.1
+xgboost==2.1.4
+shap==0.47.2
+matplotlib==3.10.9
+openpyxl==3.1.5
+joblib==1.6.0
+pytest==9.2.0

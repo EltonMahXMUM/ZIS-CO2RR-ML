@@ -1,0 +1,218 @@
+{
+  "n_rows_evaluated": 209,
+  "second_order_shap": {
+    "sum_identity_max_err": 3.3306690738754696e-15,
+    "pct_material_x_material": 80.81426465936315,
+    "pct_material_x_protocol": 19.18573534063687,
+    "pct_protocol_x_protocol": 0.0,
+    "top_non_pristine_pairs": [
+      {
+        "feature_a": "modifier_component_count",
+        "feature_b": "morphology_family",
+        "interaction_category": "Material x Material",
+        "mean_abs_2phi_ij": 0.015407521094295116,
+        "involves_pristine_flag": 0
+      },
+      {
+        "feature_a": "bet_m2_g",
+        "feature_b": "modifier_family",
+        "interaction_category": "Material x Material",
+        "mean_abs_2phi_ij": 0.013719444650692489,
+        "involves_pristine_flag": 0
+      },
+      {
+        "feature_a": "morphology_family",
+        "feature_b": "strategy_family",
+        "interaction_category": "Material x Material",
+        "mean_abs_2phi_ij": 0.009035333477094912,
+        "involves_pristine_flag": 0
+      },
+      {
+        "feature_a": "modifier_component_count",
+        "feature_b": "protocol_family",
+        "interaction_category": "Material x Protocol",
+        "mean_abs_2phi_ij": 0.008816367228413719,
+        "involves_pristine_flag": 0
+      },
+      {
+        "feature_a": "modifier_family",
+        "feature_b": "protocol_family",
+        "interaction_category": "Material x Protocol",
+        "mean_abs_2phi_ij": 0.008810461893042689,
+        "involves_pristine_flag": 0
+      },
+      {
+        "feature_a": "protocol_family",
+        "feature_b": "strategy_family",
+        "interaction_category": "Material x Protocol",
+        "mean_abs_2phi_ij": 0.008082035253621951,
+        "involves_pristine_flag": 0
+      },
+      {
+        "feature_a": "modifier_family",
+        "feature_b": "morphology_family",
+        "interaction_category": "Material x Material",
+        "mean_abs_2phi_ij": 0.007937878781824914,
+        "involves_pristine_flag": 0
+      },
+      {
+        "feature_a": "modifier_family",
+        "feature_b": "zis_electronegativity_mismatch",
+        "interaction_category": "Material x Material",
+        "mean_abs_2phi_ij": 0.007844942856730193,
+        "involves_pristine_flag": 0
+      },
+      {
+        "feature_a": "loading_fraction_clean",
+        "feature_b": "strategy_family",
+        "interaction_category": "Material x Material",
+        "mean_abs_2phi_ij": 0.007361370216486782,
+        "involves_pristine_flag": 0
+      },
+      {
+        "feature_a": "morphology_family",
+        "feature_b": "protocol_family",
+        "interaction_category": "Material x Protocol",
+        "mean_abs_2phi_ij": 0.007109346190452985,
+        "involves_pristine_flag": 0
+      },
+      {
+        "feature_a": "modifier_component_count",
+        "feature_b": "modifier_family",
+        "interaction_category": "Material x Material",
+        "mean_abs_2phi_ij": 0.006754789759359556,
+        "involves_pristine_flag": 0
+      },
+      {
+        "feature_a": "bet_m2_g",
+        "feature_b": "protocol_family",
+        "interaction_category": "Material x Protocol",
+        "mean_abs_2phi_ij": 0.006600682148351593,
+        "involves_pristine_flag": 0
+      }
+    ]
+  },
+  "partner_class_hierarchy": {
+    "Carbon / g-C3N4 / COF / MOF / MXene partner": {
+      "partner_class": "Carbon / g-C3N4 / COF / MOF / MXene partner",
+      "n_records": 26,
+      "n_papers": 12,
+      "paper_balanced_y_cen": 0.034911833276727935,
+      "raw_mean_y_cen": -0.06202766721260449,
+      "median_bandgap_ev": 2.385,
+      "median_bet_m2_g": 62.25,
+      "median_delta_chi": 0.611428571
+    },
+    "Elemental dopant / vacancy-only": {
+      "partner_class": "Elemental dopant / vacancy-only",
+      "n_records": 27,
+      "n_papers": 9,
+      "paper_balanced_y_cen": 0.12186468253968813,
+      "raw_mean_y_cen": 0.22682327727480303,
+      "median_bandgap_ev": 2.57,
+      "median_bet_m2_g": 68.23,
+      "median_delta_chi": 0.978571429
+    },
+    "Metal / alloy / single-atom cocatalyst": {
+      "partner_class": "Metal / alloy / single-atom cocatalyst",
+      "n_records": 23,
+      "n_papers": 15,
+      "paper_balanced_y_cen": 0.03808723387793102,
+      "raw_mean_y_cen": 0.11253403247493912,
+      "median_bandgap_ev": 2.47,
+      "median_bet_m2_g": 61.66,
+      "median_delta_chi": null
+    },
+    "Metal oxide / hydroxide / oxometalate partner": {
+      "partner_class": "Metal oxide / hydroxide / oxometalate partner",
+      "n_records": 40,
+      "n_papers": 11,
+      "paper_balanced_y_cen": 0.1421930458535681,
+      "raw_mean_y_cen": 0.15830425314482768,
+      "median_bandgap_ev": 2.4,
+      "median_bet_m2_g": 77.6,
+      "median_delta_chi": 0.576428571
+    },
+    "Metal sulfide / chalcogenide partner": {
+      "partner_class": "Metal sulfide / chalcogenide partner",
+      "n_records": 41,
+      "n_papers": 8,
+      "paper_balanced_y_cen": 0.35259798289442523,
+      "raw_mean_y_cen": 0.19395697090989347,
+      "median_bandgap_ev": 2.42,
+      "median_bet_m2_g": 10.0,
+      "median_delta_chi": 0.083571429
+    },
+    "Other / unspecified": {
+      "partner_class": "Other / unspecified",
+      "n_records": 27,
+      "n_papers": 8,
+      "paper_balanced_y_cen": -0.4251207297556232,
+      "raw_mean_y_cen": -0.14788749517160454,
+      "median_bandgap_ev": 2.53,
+      "median_bet_m2_g": 171.6381,
+      "median_delta_chi": null
+    },
+    "Physical mixture": {
+      "partner_class": "Physical mixture",
+      "n_records": 6,
+      "n_papers": 3,
+      "paper_balanced_y_cen": -0.07760569882658681,
+      "raw_mean_y_cen": 0.18088068947163247,
+      "median_bandgap_ev": 2.36,
+      "median_bet_m2_g": 55.66,
+      "median_delta_chi": 0.4236111115
+    },
+    "Pristine ZIS host": {
+      "partner_class": "Pristine ZIS host",
+      "n_records": 19,
+      "n_papers": 14,
+      "paper_balanced_y_cen": -1.0419620750680354,
+      "raw_mean_y_cen": -0.9724483992689893,
+      "median_bandgap_ev": 2.495,
+      "median_bet_m2_g": 82.957,
+      "median_delta_chi": 0.0
+    }
+  },
+  "sulfur_vacancy_modified": {
+    "with_sulfur_vacancy": {
+      "n_records": 30,
+      "n_papers": 10,
+      "paper_balanced_y_cen": 0.24814156099558837
+    },
+    "without_sulfur_vacancy": {
+      "n_records": 112,
+      "n_papers": 43,
+      "paper_balanced_y_cen": 0.09805204958445442
+    }
+  },
+  "regime_strategy_gaps": {
+    "Donor-free gas-solid H2O vapor": {
+      "heterojunction_y_cen": 0.24716076124639388,
+      "pristine_y_cen": -0.5917764610237525,
+      "hj_minus_pristine_gap": 0.8389372222701463,
+      "n_records_regime": 9,
+      "n_papers_regime": 2
+    },
+    "MeCN/TEOA + [Co(bpy)3]2+": {
+      "heterojunction_y_cen": -0.12051252322093628,
+      "pristine_y_cen": -0.33698094329534434,
+      "hj_minus_pristine_gap": 0.21646842007440806,
+      "n_records_regime": 21,
+      "n_papers_regime": 2
+    },
+    "Mediator-free liquid / slurry": {
+      "heterojunction_y_cen": 0.4641299117046681,
+      "pristine_y_cen": -1.3195774680891867,
+      "hj_minus_pristine_gap": 1.7837073797938547,
+      "n_records_regime": 179,
+      "n_papers_regime": 53
+    }
+  },
+  "evb_oxidation_subset": {
+    "n_records": 16,
+    "n_papers": 4,
+    "spearman_rho": 0.5918596460777247,
+    "p_value": 0.015724329713224794
+  }
+}

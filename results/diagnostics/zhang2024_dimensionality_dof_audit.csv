@@ -1,0 +1,9 @@
+dataset,variant,n_samples,n_papers,n_encoded_features,n_pc_80pct,n_pc_90pct,ten_x_pc80_rule,sample_to_pc80_ratio,pc1_var_pct,pc2_var_pct
+cohort209_full_mat_proto,unpruned,209,57,110,22,31,220,9.5,9.57,9.29
+cohort209_full_mat_proto,pruned_r08,209,57,80,25,32,250,8.36,8.4,6.19
+cohort209_materials_only,unpruned,209,57,67,22,28,220,9.5,10.55,8.6
+cohort209_materials_only,pruned_r08,209,57,55,23,29,230,9.09,8.25,7.3
+cohort97_clean_mat_proto,unpruned,97,18,84,11,15,110,8.82,16.77,11.03
+cohort97_clean_mat_proto,pruned_r08,97,18,50,12,16,120,8.08,12.55,11.04
+cohort97_materials_only,unpruned,97,18,51,10,13,100,9.7,20.11,12.76
+cohort97_materials_only,pruned_r08,97,18,33,11,14,110,8.82,15.72,11.76

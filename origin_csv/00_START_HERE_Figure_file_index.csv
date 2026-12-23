@@ -1,0 +1,18 @@
+Figure_or_Table,Panel,Relative_CSV_Path,Origin_Column_Roles,Plotting_and_Integrity_Note
+Tables,All,Tables/Table_Task1b_209_UnseenPaper_Ranking_AllModels_and_Ablations.csv,Tabular,5x5 nested leave-paper-out ranking metrics + ablations
+Fig 2,a,Main_Figures/Fig02a_Cohort_Funnel.csv,A=Category; B=Records; C=Papers,Nested audit counts; do not sum stages
+Fig 2,b,Main_Figures/Fig02b_LogRate_Distributions_277_209_97.csv,A/B/C=Histogram inputs,"Natural log ln(1 + rate/r*), r*=1 umol gcat^-1 h^-1"
+Fig 2,"c,d",Main_Figures/Fig02cd_Zhang2024_tSNE_PCA_Activity_vs_Source_209.csv,tsne_1/tsne_2 (or pc1/pc2); color by activity_transformed (top) vs source_paper_id (bottom),Directly mirrors Zhang et al. ACS Catal. 2024 Figs. 2-5
+Fig 3,"a,b",Main_Figures/Fig03b_cohort209_char_pearson_r.csv,Heatmap matrix (pre-computed r); use _n.csv for cell labels,"Oct-16 verified corrections applied; blank = insufficient pairs, never zero"
+Fig 4,a,Main_Figures/Fig04a_UnseenPaper_Ranking_8Models_and_Null.csv,"Display_Name vs proto_ndcg3, proto_pair_acc, proto_median_rho, proto_top3",5x5 nested leave-paper-out across 27 unseen identical-protocol series
+Fig 4,"b,c,d",Main_Figures/Fig04b_Task1_209_FeatureGroup_Ablation.csv,Grouped bars by profile and family,Proves protocol drives cross-paper log-rate while materials drive unseen-paper ranking
+Fig 5,a-h,Main_Figures/Fig05_FitLines_TrainFit_TestFit_All8Models.csv,Explicit Legend_Label = 'Train fit' / 'Test fit',Fixes Reviewer 2 Minor Comment 1 (no 'B'/'D' labels; names match Table 2)
+Fig 6,"a,b",Main_Figures/Fig6b_Task1b_UnseenPaper_ExtraTrees_SHAP_Numeric_Colored_Layer.csv,"Layer 1 (Numeric): X=shap_value, Y=y_jittered, Color=color_value_0_to_1; Layer 2 (Grey): X=shap_value, Y=y_jittered, fixed grey",EXACT replay on saved outer-fold pipelines (max diff < 1e-6); grey-safe nominal categories
+Fig S3,"a,b",Supporting_Figures/FigS3b_Task2a_97_BugFixed_SVR_SHAP_Numeric_Colored_Layer.csv,"Layer 1 (Numeric): X=shap_value, Y=y_jittered, Color=color_value_0_to_1; Layer 2 (Grey): X=shap_value, Y=y_jittered, fixed grey",EXACT replay on saved outer-fold pipelines (max diff < 1e-6); grey-safe nominal categories
+Fig S4,"a,b",Supporting_Figures/FigS4b_Task2a_97_BugFixed_ExtraTrees_SHAP_Numeric_Colored_Layer.csv,"Layer 1 (Numeric): X=shap_value, Y=y_jittered, Color=color_value_0_to_1; Layer 2 (Grey): X=shap_value, Y=y_jittered, fixed grey",EXACT replay on saved outer-fold pipelines (max diff < 1e-6); grey-safe nominal categories
+Fig 7,"a,b",Main_Figures/Fig07a_Chemical_Strategy_WithinStudy_Centered_209.csv,Paired bars of paper-balanced observed vs predicted centered score,Shows pristine < physical mixture < dopant < heterojunction ordering across unseen papers
+
+Fig 8,"a-d",Main_Figures/Fig08abcd_SHAP_Design_Windows_Points.csv,"val vs shap_value grouped by source_feature & tertile","Exact-replay non-pristine SHAP dependence windows (bandgap <2.57 eV, loading 0.2-3.0%, BET 10-122 m2/g, EN mismatch <=0.45)"
+Fig 8,e,Main_Figures/Fig08e_Applicability_Domain_vs_Error_209.csv,"ad_dist5 quartiles vs abs_err","5-NN applicability domain calibration across 209 unseen predictions (Spearman r=+0.341, p=4.26e-7)"
+Fig 8,f,Main_Figures/Fig08f_Pairwise_Uncertainty_Calibration.csv,"confidence_tier vs pairwise_acc_pct","Pairwise z-score calibration across 648 unseen catalyst pairs (50.0% -> 56.9% -> 72.7%)"
+Tables,Task 2b L1,Tables/Table_Task2b_Robust_L1_LPO_Summary.csv,Tabular,"L1-loss (absolute_error) + |r|<=0.8 pruned Task 2b LPO reaching dy R2=+0.061 and log R2=+0.287"

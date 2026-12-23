@@ -1,0 +1,6 @@
+tier,pairwise_acc_5x5_pct,mean_pairs
+Ties (z = 0),50.0,277.6
+Low/Mid (0 < z < 0.15),59.19,170.6
+High (z >= 0.15),80.84,199.8
+Very High (z >= 0.30),84.19,173.2
+Ultra High (z >= 1.00),88.44,147.0

@@ -1,0 +1,498 @@
+{
+  "ExtraTrees": {
+    "identical_protocol_series": {
+      "bootstrap_95ci": {
+        "spearman_rho": {
+          "mean": 0.5385,
+          "ci95_low": 0.3972,
+          "ci95_high": 0.6812
+        },
+        "kendall_tau": {
+          "mean": 0.487,
+          "ci95_low": 0.3544,
+          "ci95_high": 0.6136
+        },
+        "pairwise_acc": {
+          "mean": 0.6941,
+          "ci95_low": 0.6419,
+          "ci95_high": 0.7526
+        },
+        "ndcg_at_3": {
+          "mean": 0.7848,
+          "ci95_low": 0.711,
+          "ci95_high": 0.8544
+        },
+        "top1_hit": {
+          "mean": 0.3207,
+          "ci95_low": 0.2079,
+          "ci95_high": 0.4506
+        },
+        "best_in_top3": {
+          "mean": 0.717,
+          "ci95_low": 0.6003,
+          "ci95_high": 0.8413
+        },
+        "median_spearman_rho": {
+          "median": 0.7176,
+          "ci95_low": 0.3381,
+          "ci95_high": 0.7746
+        }
+      },
+      "permutation_null": {
+        "spearman_rho": {
+          "null_mean": 0.0011,
+          "p_value": 0.001
+        },
+        "pairwise_acc": {
+          "null_mean": 0.5004,
+          "p_value": 0.001
+        },
+        "ndcg_at_3": {
+          "null_mean": 0.6289,
+          "p_value": 0.001
+        },
+        "top1_hit": {
+          "null_mean": 0.1878,
+          "p_value": 0.04595
+        },
+        "best_in_top3": {
+          "null_mean": 0.5621,
+          "p_value": 0.03297
+        }
+      }
+    },
+    "per_paper": {
+      "bootstrap_95ci": {
+        "spearman_rho": {
+          "mean": 0.5415,
+          "ci95_low": 0.3935,
+          "ci95_high": 0.6811
+        },
+        "kendall_tau": {
+          "mean": 0.4908,
+          "ci95_low": 0.3473,
+          "ci95_high": 0.6251
+        },
+        "pairwise_acc": {
+          "mean": 0.6972,
+          "ci95_low": 0.6395,
+          "ci95_high": 0.7569
+        },
+        "ndcg_at_3": {
+          "mean": 0.7856,
+          "ci95_low": 0.7111,
+          "ci95_high": 0.859
+        },
+        "top1_hit": {
+          "mean": 0.3265,
+          "ci95_low": 0.208,
+          "ci95_high": 0.4581
+        },
+        "best_in_top3": {
+          "mean": 0.7115,
+          "ci95_low": 0.5748,
+          "ci95_high": 0.8469
+        },
+        "median_spearman_rho": {
+          "median": 0.7215,
+          "ci95_low": 0.2631,
+          "ci95_high": 0.7955
+        }
+      },
+      "permutation_null": {
+        "spearman_rho": {
+          "null_mean": 0.003,
+          "p_value": 0.001
+        },
+        "pairwise_acc": {
+          "null_mean": 0.5013,
+          "p_value": 0.001
+        },
+        "ndcg_at_3": {
+          "null_mean": 0.6287,
+          "p_value": 0.001
+        },
+        "top1_hit": {
+          "null_mean": 0.19,
+          "p_value": 0.03596
+        },
+        "best_in_top3": {
+          "null_mean": 0.5562,
+          "p_value": 0.03097
+        }
+      }
+    }
+  },
+  "SVR": {
+    "identical_protocol_series": {
+      "bootstrap_95ci": {
+        "spearman_rho": {
+          "mean": 0.4257,
+          "ci95_low": 0.2679,
+          "ci95_high": 0.569
+        },
+        "kendall_tau": {
+          "mean": 0.3712,
+          "ci95_low": 0.2423,
+          "ci95_high": 0.5006
+        },
+        "pairwise_acc": {
+          "mean": 0.6419,
+          "ci95_low": 0.5893,
+          "ci95_high": 0.6986
+        },
+        "ndcg_at_3": {
+          "mean": 0.7397,
+          "ci95_low": 0.6547,
+          "ci95_high": 0.813
+        },
+        "top1_hit": {
+          "mean": 0.2541,
+          "ci95_low": 0.1589,
+          "ci95_high": 0.3554
+        },
+        "best_in_top3": {
+          "mean": 0.6941,
+          "ci95_low": 0.5505,
+          "ci95_high": 0.8248
+        },
+        "median_spearman_rho": {
+          "median": 0.5025,
+          "ci95_low": 0.1309,
+          "ci95_high": 0.7255
+        }
+      },
+      "permutation_null": {
+        "spearman_rho": {
+          "null_mean": 0.0011,
+          "p_value": 0.001
+        },
+        "pairwise_acc": {
+          "null_mean": 0.5004,
+          "p_value": 0.001
+        },
+        "ndcg_at_3": {
+          "null_mean": 0.6289,
+          "p_value": 0.004
+        },
+        "top1_hit": {
+          "null_mean": 0.1878,
+          "p_value": 0.24076
+        },
+        "best_in_top3": {
+          "null_mean": 0.5621,
+          "p_value": 0.07692
+        }
+      }
+    },
+    "per_paper": {
+      "bootstrap_95ci": {
+        "spearman_rho": {
+          "mean": 0.424,
+          "ci95_low": 0.2625,
+          "ci95_high": 0.5572
+        },
+        "kendall_tau": {
+          "mean": 0.3688,
+          "ci95_low": 0.2278,
+          "ci95_high": 0.5006
+        },
+        "pairwise_acc": {
+          "mean": 0.6423,
+          "ci95_low": 0.5842,
+          "ci95_high": 0.6968
+        },
+        "ndcg_at_3": {
+          "mean": 0.7388,
+          "ci95_low": 0.6585,
+          "ci95_high": 0.8174
+        },
+        "top1_hit": {
+          "mean": 0.2573,
+          "ci95_low": 0.1552,
+          "ci95_high": 0.3665
+        },
+        "best_in_top3": {
+          "mean": 0.6877,
+          "ci95_low": 0.5446,
+          "ci95_high": 0.8265
+        },
+        "median_spearman_rho": {
+          "median": 0.5122,
+          "ci95_low": 0.0655,
+          "ci95_high": 0.7461
+        }
+      },
+      "permutation_null": {
+        "spearman_rho": {
+          "null_mean": 0.003,
+          "p_value": 0.001
+        },
+        "pairwise_acc": {
+          "null_mean": 0.5013,
+          "p_value": 0.001
+        },
+        "ndcg_at_3": {
+          "null_mean": 0.6287,
+          "p_value": 0.001
+        },
+        "top1_hit": {
+          "null_mean": 0.19,
+          "p_value": 0.2048
+        },
+        "best_in_top3": {
+          "null_mean": 0.5562,
+          "p_value": 0.07493
+        }
+      }
+    }
+  },
+  "RandomForest": {
+    "identical_protocol_series": {
+      "bootstrap_95ci": {
+        "spearman_rho": {
+          "mean": 0.4104,
+          "ci95_low": 0.2471,
+          "ci95_high": 0.5674
+        },
+        "kendall_tau": {
+          "mean": 0.3615,
+          "ci95_low": 0.2082,
+          "ci95_high": 0.506
+        },
+        "pairwise_acc": {
+          "mean": 0.6415,
+          "ci95_low": 0.5776,
+          "ci95_high": 0.7049
+        },
+        "ndcg_at_3": {
+          "mean": 0.7489,
+          "ci95_low": 0.68,
+          "ci95_high": 0.814
+        },
+        "top1_hit": {
+          "mean": 0.2174,
+          "ci95_low": 0.1213,
+          "ci95_high": 0.3287
+        },
+        "best_in_top3": {
+          "mean": 0.5593,
+          "ci95_low": 0.4015,
+          "ci95_high": 0.7165
+        },
+        "median_spearman_rho": {
+          "median": 0.5,
+          "ci95_low": 0.1234,
+          "ci95_high": 0.7746
+        }
+      },
+      "permutation_null": {
+        "spearman_rho": {
+          "null_mean": 0.0011,
+          "p_value": 0.001
+        },
+        "pairwise_acc": {
+          "null_mean": 0.5004,
+          "p_value": 0.001
+        },
+        "ndcg_at_3": {
+          "null_mean": 0.6289,
+          "p_value": 0.001
+        },
+        "top1_hit": {
+          "null_mean": 0.1878,
+          "p_value": 0.4016
+        },
+        "best_in_top3": {
+          "null_mean": 0.5621,
+          "p_value": 0.43457
+        }
+      }
+    },
+    "per_paper": {
+      "bootstrap_95ci": {
+        "spearman_rho": {
+          "mean": 0.4084,
+          "ci95_low": 0.2239,
+          "ci95_high": 0.5714
+        },
+        "kendall_tau": {
+          "mean": 0.3599,
+          "ci95_low": 0.193,
+          "ci95_high": 0.5054
+        },
+        "pairwise_acc": {
+          "mean": 0.6422,
+          "ci95_low": 0.578,
+          "ci95_high": 0.7113
+        },
+        "ndcg_at_3": {
+          "mean": 0.7483,
+          "ci95_low": 0.6777,
+          "ci95_high": 0.82
+        },
+        "top1_hit": {
+          "mean": 0.2192,
+          "ci95_low": 0.1223,
+          "ci95_high": 0.3256
+        },
+        "best_in_top3": {
+          "mean": 0.5477,
+          "ci95_low": 0.3913,
+          "ci95_high": 0.7083
+        },
+        "median_spearman_rho": {
+          "median": 0.5013,
+          "ci95_low": 0.1205,
+          "ci95_high": 0.7746
+        }
+      },
+      "permutation_null": {
+        "spearman_rho": {
+          "null_mean": 0.003,
+          "p_value": 0.001
+        },
+        "pairwise_acc": {
+          "null_mean": 0.5013,
+          "p_value": 0.001
+        },
+        "ndcg_at_3": {
+          "null_mean": 0.6287,
+          "p_value": 0.001
+        },
+        "top1_hit": {
+          "null_mean": 0.19,
+          "p_value": 0.36364
+        },
+        "best_in_top3": {
+          "null_mean": 0.5562,
+          "p_value": 0.5045
+        }
+      }
+    }
+  },
+  "XGBoost": {
+    "identical_protocol_series": {
+      "bootstrap_95ci": {
+        "spearman_rho": {
+          "mean": 0.4064,
+          "ci95_low": 0.2404,
+          "ci95_high": 0.5651
+        },
+        "kendall_tau": {
+          "mean": 0.3683,
+          "ci95_low": 0.2201,
+          "ci95_high": 0.5064
+        },
+        "pairwise_acc": {
+          "mean": 0.6375,
+          "ci95_low": 0.5763,
+          "ci95_high": 0.6992
+        },
+        "ndcg_at_3": {
+          "mean": 0.74,
+          "ci95_low": 0.6724,
+          "ci95_high": 0.8015
+        },
+        "top1_hit": {
+          "mean": 0.2519,
+          "ci95_low": 0.1467,
+          "ci95_high": 0.3746
+        },
+        "best_in_top3": {
+          "mean": 0.6041,
+          "ci95_low": 0.46,
+          "ci95_high": 0.7415
+        },
+        "median_spearman_rho": {
+          "median": 0.5025,
+          "ci95_low": 0.1176,
+          "ci95_high": 0.7746
+        }
+      },
+      "permutation_null": {
+        "spearman_rho": {
+          "null_mean": 0.0011,
+          "p_value": 0.001
+        },
+        "pairwise_acc": {
+          "null_mean": 0.5004,
+          "p_value": 0.001
+        },
+        "ndcg_at_3": {
+          "null_mean": 0.6289,
+          "p_value": 0.004
+        },
+        "top1_hit": {
+          "null_mean": 0.1878,
+          "p_value": 0.24076
+        },
+        "best_in_top3": {
+          "null_mean": 0.5621,
+          "p_value": 0.28372
+        }
+      }
+    },
+    "per_paper": {
+      "bootstrap_95ci": {
+        "spearman_rho": {
+          "mean": 0.4039,
+          "ci95_low": 0.2285,
+          "ci95_high": 0.5693
+        },
+        "kendall_tau": {
+          "mean": 0.3659,
+          "ci95_low": 0.1982,
+          "ci95_high": 0.5185
+        },
+        "pairwise_acc": {
+          "mean": 0.6378,
+          "ci95_low": 0.5776,
+          "ci95_high": 0.7034
+        },
+        "ndcg_at_3": {
+          "mean": 0.7391,
+          "ci95_low": 0.6725,
+          "ci95_high": 0.8083
+        },
+        "top1_hit": {
+          "mean": 0.255,
+          "ci95_low": 0.1379,
+          "ci95_high": 0.3808
+        },
+        "best_in_top3": {
+          "mean": 0.5942,
+          "ci95_low": 0.4471,
+          "ci95_high": 0.7387
+        },
+        "median_spearman_rho": {
+          "median": 0.5129,
+          "ci95_low": 0.0902,
+          "ci95_high": 0.7746
+        }
+      },
+      "permutation_null": {
+        "spearman_rho": {
+          "null_mean": 0.003,
+          "p_value": 0.001
+        },
+        "pairwise_acc": {
+          "null_mean": 0.5013,
+          "p_value": 0.001
+        },
+        "ndcg_at_3": {
+          "null_mean": 0.6287,
+          "p_value": 0.001
+        },
+        "top1_hit": {
+          "null_mean": 0.19,
+          "p_value": 0.2048
+        },
+        "best_in_top3": {
+          "null_mean": 0.5562,
+          "p_value": 0.32268
+        }
+      }
+    }
+  }
+}

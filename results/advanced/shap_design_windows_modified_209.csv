@@ -1,0 +1,16 @@
+source_feature,feature_label,modified_n_total,spearman_val_shap,spearman_p,tertile,n_bin,val_min,val_max,mean_shap,median_shap,frac_positive_shap
+bandgap_ev,Optical bandgap (eV),172,-0.3747,4.097779508807304e-07,T1 (Low),57,0.6,2.38,0.00733,0.00201,0.7895
+bandgap_ev,Optical bandgap (eV),172,-0.3747,4.097779508807304e-07,T2 (Mid),57,2.39,2.56,0.00628,0.00277,0.8947
+bandgap_ev,Optical bandgap (eV),172,-0.3747,4.097779508807304e-07,T3 (High),58,2.57,2.8,-0.00399,-0.0049,0.1034
+loading_fraction_clean,Loading fraction (wt/mol frac.),45,-0.3472,0.019468901912961314,T1 (Low),15,0.002,0.024,0.02761,0.01838,1.0
+loading_fraction_clean,Loading fraction (wt/mol frac.),45,-0.3472,0.019468901912961314,T2 (Mid),15,0.024,0.03,0.04658,0.04609,1.0
+loading_fraction_clean,Loading fraction (wt/mol frac.),45,-0.3472,0.019468901912961314,T3 (High),15,0.03,4.07,0.00012,0.01862,0.8
+bet_m2_g,BET surface area (m² g⁻¹),104,-0.2701,0.0055492531245318255,T1 (Low),35,10.0,60.3,0.0226,0.02353,1.0
+bet_m2_g,BET surface area (m² g⁻¹),104,-0.2701,0.0055492531245318255,T2 (Mid),34,61.66,122.0,0.02501,0.02126,0.9706
+bet_m2_g,BET surface area (m² g⁻¹),104,-0.2701,0.0055492531245318255,T3 (High),35,125.4,911.66,-0.02063,0.02816,0.7143
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),69,-0.6678,3.6635670416969235e-10,T1 (Low),23,0.0057,0.4529,0.07965,0.02721,0.8696
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),69,-0.6678,3.6635670416969235e-10,T2 (Mid),23,0.4529,0.6114,-0.00714,-0.00912,0.0435
+zis_electronegativity_mismatch,ZIS EN mismatch (Δχ),69,-0.6678,3.6635670416969235e-10,T3 (High),23,0.6114,0.9986,-0.00771,-0.00955,0.3913
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),69,-0.4366,0.00017651275604084834,T1 (Low),23,3.1429,20.6667,0.02285,0.01155,0.6087
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),69,-0.4366,0.00017651275604084834,T2 (Mid),23,20.6667,44.8571,-0.00357,-0.00423,0.3913
+zis_covalent_radius_mismatch,ZIS cov.-radius mismatch (pm),69,-0.4366,0.00017651275604084834,T3 (High),23,56.1429,72.0,0.00085,0.00557,0.6522

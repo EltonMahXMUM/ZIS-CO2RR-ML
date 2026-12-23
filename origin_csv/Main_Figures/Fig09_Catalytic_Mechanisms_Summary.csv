@@ -1,0 +1,27 @@
+panel,label,group,value,n_records,n_papers
+Fig09a_2ndOrder_SHAP,modifier_component_count x morphology_family,Material x Material,0.015407521094295116,209,57
+Fig09a_2ndOrder_SHAP,bet_m2_g x modifier_family,Material x Material,0.013719444650692489,209,57
+Fig09a_2ndOrder_SHAP,morphology_family x strategy_family,Material x Material,0.009035333477094912,209,57
+Fig09a_2ndOrder_SHAP,modifier_component_count x protocol_family,Material x Protocol,0.008816367228413719,209,57
+Fig09a_2ndOrder_SHAP,modifier_family x protocol_family,Material x Protocol,0.008810461893042689,209,57
+Fig09a_2ndOrder_SHAP,protocol_family x strategy_family,Material x Protocol,0.008082035253621951,209,57
+Fig09a_2ndOrder_SHAP,modifier_family x morphology_family,Material x Material,0.007937878781824914,209,57
+Fig09a_2ndOrder_SHAP,modifier_family x zis_electronegativity_mismatch,Material x Material,0.007844942856730193,209,57
+Fig09a_2ndOrder_SHAP,loading_fraction_clean x strategy_family,Material x Material,0.007361370216486782,209,57
+Fig09a_2ndOrder_SHAP,morphology_family x protocol_family,Material x Protocol,0.007109346190452985,209,57
+Fig09a_2ndOrder_SHAP,modifier_component_count x modifier_family,Material x Material,0.006754789759359556,209,57
+Fig09b_Partner_Class,Metal sulfide / chalcogenide partner,PartnerClass,0.35259798289442523,41,8
+Fig09b_Partner_Class,Metal oxide / hydroxide / oxometalate partner,PartnerClass,0.1421930458535681,40,11
+Fig09b_Partner_Class,Elemental dopant / vacancy-only,PartnerClass,0.12186468253968813,27,9
+Fig09b_Partner_Class,Metal / alloy / single-atom cocatalyst,PartnerClass,0.03808723387793102,23,15
+Fig09b_Partner_Class,Carbon / g-C3N4 / COF / MOF / MXene partner,PartnerClass,0.034911833276727935,26,12
+Fig09b_Partner_Class,Physical mixture,PartnerClass,-0.07760569882658681,6,3
+Fig09b_Partner_Class,Other / unspecified,PartnerClass,-0.4251207297556232,27,8
+Fig09b_Partner_Class,Pristine ZIS host,PartnerClass,-1.0419620750680354,19,14
+Fig09b_Partner_Class,Sulfur-vacancy modified,SulfurVacancy,0.24814156099558837,30,10
+Fig09c_Regime_Coupling,Donor-free gas-solid H2O vapor,Intimate heterojunction,0.24716076124639388,9,2
+Fig09c_Regime_Coupling,Donor-free gas-solid H2O vapor,Pristine ZIS host,-0.5917764610237525,9,2
+Fig09c_Regime_Coupling,MeCN/TEOA + [Co(bpy)3]2+,Intimate heterojunction,-0.12051252322093628,21,2
+Fig09c_Regime_Coupling,MeCN/TEOA + [Co(bpy)3]2+,Pristine ZIS host,-0.33698094329534434,21,2
+Fig09c_Regime_Coupling,Mediator-free liquid / slurry,Intimate heterojunction,0.4641299117046681,179,53
+Fig09c_Regime_Coupling,Mediator-free liquid / slurry,Pristine ZIS host,-1.3195774680891867,179,53

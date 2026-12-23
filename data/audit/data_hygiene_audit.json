@@ -1,0 +1,40 @@
+{
+  "source_hashes": {
+    "el277": "4ae9da5cdec6d818b4a4831d9437ea0713c76711c386242108d530c41b4a502e",
+    "obs209": "52609b6f8f0ccecf0532dfbbc9ec9c332e1d1d0228a704a3845a9188213d42a4",
+    "pairs97": "b05b8a4e5cde5946a2b00185465593c516904a99b2160e08041128dbce8d51da",
+    "field_corrections": "b8d8d39fbf8c91dd71f0b6d0d9ad054101753740d75dd043ad8ef9b548303503",
+    "host_scope_ledger": "241eb7f5ad6b40dc731b1c229077d60cfd1c4a508618922a64949b2442ba51d8",
+    "cohort_flow": "0aad7a3c7c84c3691166d99f0a20c266fc319c702f95060c91675b59183cb739",
+    "element_props": "6e66e92f962d001ba8f3339dab7f0e161de59149681d7327c9a63df1ca6c5a2f"
+  },
+  "banned_columns_removed": [
+    "candidate_series_distance_to_mid",
+    "candidate_series_rank",
+    "candidate_series_scaled",
+    "candidate_series_scaled_sq",
+    "dual_redox_protocol_index",
+    "modifier_d_orbital_interface_index",
+    "vacancy_interface_synergy"
+  ],
+  "fixes": {
+    "cohort_209": {
+      "rows": 209,
+      "doi_groups": 57,
+      "papers_n_ge_3": 26,
+      "identical_protocol_series_n_ge_3": 27,
+      "pristine_controls": 19,
+      "zero_encoded_en_mismatch_fixed_to_nan": 13,
+      "zero_encoded_cr_mismatch_fixed_to_nan": 13
+    },
+    "cohort_97": {
+      "rows": 97,
+      "papers": 18,
+      "zero_control_cdin2s4_rows": 3,
+      "oct16_verified_field_corrections_applied": 15,
+      "zero_encoded_loading_en_mismatch_fixed_to_nan": 53,
+      "zero_encoded_en_mismatch_fixed_to_nan": 13,
+      "zero_encoded_cr_mismatch_fixed_to_nan": 13
+    }
+  }
+}

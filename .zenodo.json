@@ -1,0 +1,27 @@
+{
+  "title": "ZnIn2S4 Photocatalytic CO2-to-CO Machine-Learning Benchmark and Reproducibility Archive",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-17",
+  "description": "Curated literature cohorts (277 eligible records, 209 scope-verified ZnIn2S4 records across 57 DOI groups, and 97 matched-control formulations across 18 papers), data-hygiene ledgers, nested leave-paper-out and within-paper cross-validation code across eight regression families, exact-replay first- and second-order SHAP scripts, OriginPro CSV data exports, vector SVG figures, and automated pytest verification.",
+  "creators": [
+    {
+      "name": "Mah, Elton Song-Zhe",
+      "affiliation": "Xiamen University Malaysia"
+    },
+    {
+      "name": "Ong, Wee-Jun",
+      "affiliation": "Xiamen University Malaysia"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "ZnIn2S4",
+    "photocatalytic CO2 reduction",
+    "machine learning",
+    "leave-paper-out cross-validation",
+    "SHAP interpretability",
+    "photocatalysis data mining"
+  ],
+  "language": "eng"
+}
